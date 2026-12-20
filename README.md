@@ -1,11 +1,11 @@
 <picture>
   <source media="(max-width: 640px)" srcset="assets/branding/banner-mobile.png">
-  <img src="assets/branding/banner.png" width="100%" alt="港美股投资指南｜从境外银行卡到全球投资的实用手册。港卡办理 · 跨境资金 · 港美股证券账户 · web3 · 投资入门">
+  <img src="assets/branding/banner.png" width="100%" alt="跨境金融入门指南｜从境外银行卡到全球投资的实用手册。港卡办理 · 跨境资金 · 港美股证券账户 · 加密资产 · Web3">
 </picture>
 
-# 香港银行卡开户与港美股投资指南
+# 跨境金融入门指南｜境外银行卡、港美股投资、加密资产与 Web3
 
-从境外银行账户到全球投资，写给内地居民的跨境金融实用手册。涵盖港卡、澳门卡、美卡办理、港美股开户攻略、券商对比、跨境支付及 Web3 入门。
+这本手册写给初次接触跨境金融的内地居民。你可以在这里查香港银行卡开户材料、澳门卡和美卡的区别，了解跨境支付、港美股开户条件与交易费用，也可以从[加密资产与 Web3 基础知识](docs/reference/web3.md)读起。
 
 [新手入门](docs/start/README.md) · [银行对比](docs/banks/README.md) · [券商资料](docs/brokers/institutions.md) · [问题速查](docs/help/README.md) · [完整目录](SUMMARY.md)
 
@@ -42,8 +42,6 @@
 
 **[核对资金用途 →](docs/funding/README.md)**　[跨境支付通](docs/funding/payment-connect.md)　[SWIFT 电汇](docs/funding/swift.md)
 
-使用数字钱包前，先分清银行卡支付和链上授权。[Web3 钱包入门：连接、签名和授权有什么区别？](docs/reference/web3.md)
-
 > [!IMPORTANT]
 > **每年等值 5 万美元的个人购汇便利化额度，不能用来买境外股票。** 转到自己的港卡也不改变用途限制。没有符合规定的资金渠道，先看[境内投资方式](docs/start/README.md)。[外汇局原文](https://www.safe.gov.cn/tianjin/2018/0628/920.html)
 
@@ -58,6 +56,12 @@
 ## ④ 已有港美股账户：交易、出金与税务申报
 
 [港美股交易时间](docs/trading/README.md) · [券商出金与销户](docs/management/README.md) · [账户受限怎么办](docs/help/README.md#restricted) · [美股 W-8BEN 税表](docs/management/w8ben.md) · [境外所得申报](docs/management/tax.md)
+
+## 加密资产与 Web3 入门
+
+加密资产记录在哪里？为什么钱包里没有付款提示，签名也可能授予他人操作权限？
+
+[认识加密资产和钱包](docs/reference/web3.md) · [分清连接、签名和授权](docs/reference/web3.md#permissions) · [保护助记词和私钥](docs/reference/web3.md#safety)
 
 ## 🔎 港卡办理与港美股开户常见问题
 

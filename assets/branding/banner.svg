@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="500" viewBox="0 0 1600 500" role="img" aria-labelledby="title desc">
-  <title id="title">港美股投资指南</title>
-  <desc id="desc">从境外银行卡到全球投资的实用手册。维港帆船驶过香港与纽约相连的夜景。</desc>
+  <title id="title">跨境金融入门指南</title>
+  <desc id="desc">从境外银行卡到全球投资的实用手册。香港与纽约的夜空中，数字地球与区块链节点相连。</desc>
   <defs>
     <linearGradient id="sky" x2="0" y2="1">
       <stop stop-color="#03102b"/>
@@ -31,6 +31,11 @@
       <stop offset=".5" stop-color="#ffde9a"/>
       <stop offset="1" stop-color="#eab361"/>
     </linearGradient>
+    <radialGradient id="globe" cx=".32" cy=".24" r=".82">
+      <stop stop-color="#219ee5" stop-opacity=".8"/>
+      <stop offset=".7" stop-color="#09346c" stop-opacity=".96"/>
+      <stop offset="1" stop-color="#031b46"/>
+    </radialGradient>
     <linearGradient id="glass">
       <stop stop-color="#2797eb"/><stop offset=".09" stop-color="#175999"/>
       <stop offset=".38" stop-color="#14487e"/><stop offset=".42" stop-color="#0c2a50"/>
@@ -160,6 +165,32 @@
       <use xlink:href="#light" x="1586" y="36"/>
       <use xlink:href="#light" x="1410" y="123"/>
     </g>
+    <!-- Connected globe and a faceted block above the harbour -->
+    <g id="digital-assets" transform="translate(1149 78)">
+      <g fill="none" stroke="#79d5ff" stroke-width="1.2" opacity=".72">
+        <path d="M-188-31L-138-4L-87-39L-43-23M-138-4L-65 19L-87-39M42-18L77-43L112-17L173-39M77-43L89 11L112-17"/>
+        <ellipse rx="98" ry="28" transform="rotate(-17)" stroke="#ffd88a" stroke-dasharray="3 5"/>
+      </g>
+      <g fill="#b7f3ff" filter="url(#glow)">
+        <circle cx="-188" cy="-31" r="2.4"/><circle cx="-138" cy="-4" r="3.2"/>
+        <circle cx="-87" cy="-39" r="3.7"/><circle cx="-65" cy="19" r="2.8"/>
+        <circle cx="77" cy="-43" r="3.5"/><circle cx="112" cy="-17" r="2.4"/>
+        <circle cx="89" cy="11" r="3"/><circle cx="173" cy="-39" r="2.5"/>
+      </g>
+      <circle r="54" fill="url(#globe)" stroke="#7bdeff" stroke-width="1.7" filter="url(#glow)"/>
+      <g transform="rotate(-17)" stroke="#67c8ff" stroke-width="1" fill="none" opacity=".68">
+        <ellipse rx="40" ry="54"/><ellipse rx="21" ry="54"/>
+        <path d="M0-54V54M-54 0H54M-50-20Q0-8 50-20M-50 20Q0 32 50 20M-38-38Q0-30 38-38M-38 38Q0 54 38 38"/>
+      </g>
+      <g stroke-linejoin="round" stroke="#fff2bd" stroke-width="1.6">
+        <path d="M0-29L25-15L0-1L-25-15Z" fill="url(#foil)"/>
+        <path d="M-25-15L0-1V28L-25 14Z" fill="#1358a1"/>
+        <path d="M25-15L0-1V28L25 14Z" fill="#072652"/>
+      </g>
+      <path d="M-94 29C-85 65 100 4 94-29" fill="none" stroke="#ffdb8c" stroke-width="1.8" filter="url(#glow)"/>
+      <use xlink:href="#light" x="-76" y="39"/>
+      <use xlink:href="#light" x="66" y="3"/>
+    </g>
     <g opacity=".65">
       <use xlink:href="#district" transform="translate(721 380) scale(.94 1.01)"/>
       <use xlink:href="#district" transform="translate(899 381) scale(1 1.43)"/>
@@ -283,8 +314,8 @@
       <text x="390" y="82">MACAO</text>
       <text x="568" y="82">NEW YORK</text>
     </g>
-    <text id="headline" x="73" y="238" font-size="98" font-weight="800" letter-spacing="3" fill="url(#foil)">港美股投资指南</text>
+    <text id="headline" x="74" y="236" font-size="87" font-weight="800" letter-spacing="2" fill="url(#foil)">跨境金融入门指南</text>
     <text id="subtitle" x="80" y="316" font-size="37" font-weight="500" letter-spacing="3" fill="#e4f2ff">从境外银行卡到全球投资的实用手册</text>
-    <text id="topics" x="80" y="404" font-size="27" letter-spacing="1" fill="#c6e6ff" font-weight="500">港卡办理<tspan fill="#f3c57a">  ·  </tspan>跨境资金<tspan fill="#f3c57a">  ·  </tspan>港美股证券账户<tspan fill="#f3c57a">  ·  </tspan>web3<tspan fill="#f3c57a">  ·  </tspan>投资入门</text>
+    <text id="topics" x="80" y="404" font-size="27" letter-spacing="1" fill="#c6e6ff" font-weight="500">港卡办理<tspan fill="#f3c57a">  ·  </tspan>跨境资金<tspan fill="#f3c57a">  ·  </tspan>港美股证券账户<tspan fill="#f3c57a">  ·  </tspan>加密资产<tspan fill="#f3c57a">  ·  </tspan>Web3</text>
   </g>
 </svg>

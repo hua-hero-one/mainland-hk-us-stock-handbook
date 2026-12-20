@@ -28,10 +28,12 @@ def main():
         page.goto((ART / "banner.svg").as_uri())
         export(page, "banner.png")
         logo = page.locator("#logo").inner_html()
+        title = page.locator("#headline").text_content()
         (ART / "logo.svg").write_text(
             '<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 -5 64 64" '
-            'role="img" aria-label="港美股投资指南">' + logo + "</svg>\n",
+            f'role="img" aria-label="{title}">' + logo + "</svg>\n",
             encoding="utf-8",
+            newline="\n",
         )
 
         page.set_viewport_size({"width": 900, "height": 860})
@@ -56,7 +58,7 @@ def main():
           move('cities', 'translate(20 -25) scale(1.1)');
           center('headline', 1.1, 205);
           center('subtitle', 1.12, 278);
-          center('topics', 1.1, 336);
+          center('topics', 1.05, 336);
         }""")
         export(page, "banner-mobile.png")
         browser.close()

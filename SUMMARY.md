@@ -1,4 +1,4 @@
-# 港美股投资指南 · 完整目录
+# 跨境金融入门指南 · 完整目录
 
 [返回首页](README.md) · [找图文教程](docs/guides/README.md) · [我遇到了问题](docs/help/README.md)
 
@@ -31,12 +31,15 @@
 - [账户维护、提款和销户](docs/management/README.md)
   - [CRS 与境外所得申报](docs/management/tax.md) · [W-8BEN 与股息预扣](docs/management/w8ben.md)
 
+## 加密资产与 Web3 入门
+
+- [加密资产与钱包](docs/reference/web3.md) · [连接、签名与授权](docs/reference/web3.md#permissions) · [钱包安全](docs/reference/web3.md#safety)
+
 ## 出现问题时
 
 - [常见问题与处理顺序](docs/help/README.md)：[补件](docs/help/README.md#documents) · [转账未到账](docs/help/README.md#transfer) · [账户受限](docs/help/README.md#restricted)
 - [手机银行、定位与验证码](docs/help/network.md)
 - [识别假客服与账户风险](docs/help/security.md)
-- [Web3 钱包安全：连接、签名与授权](docs/reference/web3.md)
 
 ## 资料与维护
 
