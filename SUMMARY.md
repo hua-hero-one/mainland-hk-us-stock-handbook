@@ -1,4 +1,4 @@
-# 港美股投资指南 · 完整目录
+# 跨境通 · 完整目录
 
 [返回首页](README.md) · [找图文教程](docs/guides/README.md) · [我遇到了问题](docs/help/README.md)
 

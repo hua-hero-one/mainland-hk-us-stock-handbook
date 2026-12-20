@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="500" viewBox="0 0 1600 500" role="img" aria-labelledby="title desc">
-  <title id="title">港美股投资指南</title>
-  <desc id="desc">从一张银行卡开始，探索全球投资。维港帆船驶过香港与纽约相连的夜景。</desc>
+  <title id="title">跨境通｜香港银行开户咨询及现场协助</title>
+  <desc id="desc">港卡、澳门卡、美卡，港美股券商、跨境支付与 Web3。维港帆船驶过香港与纽约相连的夜景。</desc>
   <defs>
     <linearGradient id="sky" x2="0" y2="1">
       <stop stop-color="#03102b"/>
@@ -23,7 +23,7 @@
       <stop stop-color="#041128"/>
       <stop offset=".47" stop-color="#061936"/>
       <stop offset=".68" stop-color="#071c3d" stop-opacity=".95"/>
-      <stop offset=".86" stop-color="#071c3d" stop-opacity=".65"/>
+      <stop offset=".86" stop-color="#071c3d" stop-opacity=".81"/>
       <stop offset="1" stop-color="#061a39" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="foil" x2=".06" y2="1">
@@ -272,28 +272,41 @@
     <path d="M0 489Q174 405 439 474T904 435" fill="none" stroke="#2988cf" stroke-width="1.5" opacity=".5"/>
   </g>
   <g id="lettering" font-family="'Noto Sans SC','Microsoft YaHei','PingFang SC',sans-serif">
-    <g id="logo" transform="translate(78 56)">
+    <g id="logo" transform="translate(78 46)">
       <path d="M0 40L14 19V37ZM18 36V16L32 5V32ZM36 31V3L51 0V27Z" fill="#f3c57a"/>
       <path d="M0 49Q16 38 32 39T58 29Q53 45 32 45T0 49Z" fill="#56c6ff"/>
       <path d="M10 54Q20 48 34 49T54 43Q48 53 33 53T10 54Z" fill="#f3c57a"/>
     </g>
-    <g id="cities" font-family="Arial,sans-serif" font-size="21" font-weight="bold" letter-spacing="4" fill="#f8d899">
-      <text x="156" y="93">HONG KONG</text>
-      <path d="M337 85h43" stroke="#cca267" stroke-width="1.5"/>
-      <text x="404" y="93">NEW YORK</text>
+    <g id="cities" font-family="Arial,sans-serif" font-size="20" font-weight="bold" letter-spacing="3.5" fill="#f8d899">
+      <text x="156" y="82">HONG KONG</text>
+      <path d="M333 74h33m145 0h33" stroke="#cca267" stroke-width="1.5"/>
+      <text x="390" y="82">MACAO</text>
+      <text x="568" y="82">NEW YORK</text>
     </g>
-    <text id="headline" x="73" y="238" font-size="98" font-weight="800" letter-spacing="3" fill="url(#foil)">港美股投资指南</text>
-    <text id="subtitle" x="80" y="313" font-size="37" font-weight="500" letter-spacing="3" fill="#e4f2ff">从一张银行卡开始，探索全球投资</text>
-    <g id="topics" font-size="25" letter-spacing="2" fill="#c6e6ff" font-weight="500">
-      <g stroke="#69ccff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" fill="none">
-        <rect x="82" y="381" width="31" height="22" rx="4"/>
-        <path d="M83 388h29m-24 9h7M263 386h29l-7-7m7 19h-29l7 7M446 405v-25m0 25h30m-23-6v-7m8 7v-12m8 12v-20"/>
-        <path d="M626 380q8-2 15 3 7-5 15-3v23q-8-2-15 3-7-5-15-3ZM641 383v23"/>
+    <text id="headline" x="74" y="246" font-size="134" font-weight="800" letter-spacing="14" fill="url(#foil)">跨境通</text>
+    <text id="subtitle" x="80" y="327" font-size="42" font-weight="600" letter-spacing="3" fill="#e4f2ff">香港银行开户咨询及现场协助</text>
+    <g id="topics" font-size="26" letter-spacing="1" fill="#d4edff" font-weight="500">
+      <g id="cards">
+        <g stroke="#69ccff" stroke-width="2.3" stroke-linecap="round" fill="none">
+          <rect x="81" y="390" width="30" height="22" rx="4"/>
+          <path d="M82 397h28m-24 9h7"/>
+        </g>
+        <text x="123" y="411">港卡</text>
+        <circle cx="190" cy="401" r="2.7" fill="#f3c57a"/>
+        <text x="204" y="411">澳门卡</text>
+        <circle cx="298" cy="401" r="2.7" fill="#f3c57a"/>
+        <text x="312" y="411">美卡</text>
       </g>
-      <text x="126" y="402">港卡办理</text>
-      <text x="306" y="402">跨境资金</text>
-      <text x="488" y="402">证券账户</text>
-      <text x="670" y="402">投资入门</text>
+      <g id="services">
+        <g stroke="#69ccff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" fill="none">
+          <path d="M394 413v-24m0 24h27m-20-6v-7m7 7v-12m7 12v-19"/>
+          <path d="M592 395h27l-7-7m7 19h-27l7 7"/>
+          <path d="M779 386l13 7.5v15L779 416l-13-7.5v-15ZM766 393.5l13 7.5 13-7.5M779 401v15"/>
+        </g>
+        <text x="432" y="411">港美股券商</text>
+        <text x="631" y="411">跨境支付</text>
+        <text x="802" y="411" font-family="Arial,sans-serif" font-weight="bold">Web3</text>
+      </g>
     </g>
   </g>
 </svg>

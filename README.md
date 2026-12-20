@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 640px)" srcset="assets/branding/banner-mobile.png">
-  <img src="assets/branding/banner.png" width="100%" alt="港美股投资指南｜从一张银行卡开始，探索全球投资。港卡办理、跨境资金、证券账户、投资入门。">
+  <img src="assets/branding/banner.png" width="100%" alt="跨境通｜香港银行开户咨询及现场协助。港卡、澳门卡、美卡、港美股券商、跨境支付与 Web3。">
 </picture>
 
 # 跨境通｜香港银行卡开户攻略与港美股券商指南
