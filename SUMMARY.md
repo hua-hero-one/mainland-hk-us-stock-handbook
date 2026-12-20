@@ -10,11 +10,12 @@
 
 ## 需要境外银行服务
 
-- [银行对比与开户后的自检](docs/banks/README.md)
+- [银行对比与开户后的自检](docs/banks/README.md) · [香港银行开户咨询及现场协助](README.md#bank-help)
   - [证件、住址证明、出入境记录与行前清单](docs/banks/documents.md)
   - 香港银行：[汇丰 One](docs/banks/hsbc.md) · [中银香港](docs/banks/bochk.md) · [恒生](docs/banks/hang-seng.md)
   - 香港数字银行：[众安](docs/banks/za.md) · [汇立](docs/banks/welab.md)
   - 澳门银行：[蚂蚁银行](docs/banks/ant-macau.md)
+  - 美卡：[美国银行账户、借记卡与信用卡](docs/banks/us-cards.md)
   - 用卡：[汇丰蓝狮子](docs/banks/blue-lion.md) · [汇立绑微信和支付宝](docs/banks/welab.md#wallet)
 - [资金用途与转账工具](docs/funding/README.md)
   - [购汇额度与用途](docs/funding/README.md#quota) · [FPS 与 eDDA](docs/funding/README.md#local)
@@ -35,6 +36,7 @@
 - [常见问题与处理顺序](docs/help/README.md)：[补件](docs/help/README.md#documents) · [转账未到账](docs/help/README.md#transfer) · [账户受限](docs/help/README.md#restricted)
 - [手机银行、定位与验证码](docs/help/network.md)
 - [识别假客服与账户风险](docs/help/security.md)
+- [Web3 钱包安全：连接、签名与授权](docs/reference/web3.md)
 
 ## 资料与维护
 
