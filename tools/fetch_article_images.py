@@ -16,7 +16,7 @@ OUT = os.path.abspath(
 FILES = [
     ("jina1.txt", "01-broker-chief", "致富证券"),
     ("j2.txt", "06-bank-virtual-zabank", "ZA Bank"),
-    ("j4.txt", "02-broker-phillip", "盈立"),
+    ("j4.txt", "02-broker-usmart", "盈立"),
     ("col_2099895936084398296.md", "05-bank-hang-seng", "恒生"),
     ("col_2030397653838713275.md", "07b-welab-bind", "WeLab 绑卡"),
     ("col_1913555428534650200.md", "08-transfer-swift", "兴业电汇"),
@@ -34,7 +34,8 @@ UA = (
 )
 HDRS = {"User-Agent": UA, "Referer": "https://zhuanlan.zhihu.com/"}
 
-os.makedirs(TMP, exist_ok=True)
+if not os.path.isdir(TMP):
+    sys.exit("未找到 tools/zhimg 历史缓存。阅读和维护现有文档无需下载图片。")
 
 manifest = []
 for fname, slug, label in FILES:
@@ -62,6 +63,8 @@ for fname, slug, label in FILES:
             name = "%s-%02d%s" % (slug, idx, ext)
             manifest.append((slug, label, name, u, ctx))
 
+if not manifest:
+    sys.exit("未找到可用的历史图片来源，未更改图片或清单。")
 os.makedirs(OUT, exist_ok=True)
 for slug, label, name, url, ctx in manifest:
     dest = os.path.join(OUT, slug, name)

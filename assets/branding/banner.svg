@@ -1,0 +1,299 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="500" viewBox="0 0 1600 500" role="img" aria-labelledby="title desc">
+  <title id="title">港美股投资指南</title>
+  <desc id="desc">从一张银行卡开始，探索全球投资。维港帆船驶过香港与纽约相连的夜景。</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#03102b"/>
+      <stop offset=".48" stop-color="#0b3880"/>
+      <stop offset=".81" stop-color="#166dba"/>
+      <stop offset="1" stop-color="#092855"/>
+    </linearGradient>
+    <radialGradient id="dusk">
+      <stop stop-color="#ffe49c"/>
+      <stop offset=".28" stop-color="#efa777"/>
+      <stop offset=".58" stop-color="#a96086" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#3f6be3" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#104692"/>
+      <stop offset=".48" stop-color="#062854"/>
+      <stop offset="1" stop-color="#04152e"/>
+    </linearGradient>
+    <linearGradient id="shade">
+      <stop stop-color="#041128"/>
+      <stop offset=".47" stop-color="#061936"/>
+      <stop offset=".68" stop-color="#071c3d" stop-opacity=".95"/>
+      <stop offset=".86" stop-color="#071c3d" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#061a39" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="foil" x2=".06" y2="1">
+      <stop stop-color="#ffefc9"/>
+      <stop offset=".5" stop-color="#ffde9a"/>
+      <stop offset="1" stop-color="#eab361"/>
+    </linearGradient>
+    <linearGradient id="glass">
+      <stop stop-color="#2797eb"/><stop offset=".09" stop-color="#175999"/>
+      <stop offset=".38" stop-color="#14487e"/><stop offset=".42" stop-color="#0c2a50"/>
+      <stop offset=".9" stop-color="#031535"/><stop offset="1" stop-color="#2576c7"/>
+    </linearGradient>
+    <linearGradient id="bronze">
+      <stop stop-color="#ffbc62"/><stop offset=".12" stop-color="#965341"/>
+      <stop offset=".55" stop-color="#332542"/><stop offset=".9" stop-color="#101c39"/>
+      <stop offset="1" stop-color="#956142"/>
+    </linearGradient>
+    <linearGradient id="sail">
+      <stop stop-color="#ffac4c"/><stop offset=".24" stop-color="#ff6439"/>
+      <stop offset=".83" stop-color="#e72d25"/><stop offset="1" stop-color="#a61429"/>
+    </linearGradient>
+    <linearGradient id="beam">
+      <stop stop-color="#009dff" stop-opacity="0"/><stop offset=".44" stop-color="#30cbff"/>
+      <stop offset=".73" stop-color="#fff4be"/><stop offset="1" stop-color="#ffa440" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="lamp">
+      <stop stop-color="#fff9c7"/><stop offset=".07" stop-color="#ffd879"/>
+      <stop offset=".28" stop-color="#ff922c" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#ff7800" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="54" height="48" patternUnits="userSpaceOnUse">
+      <path d="M0 48V0H54" fill="none" stroke="#75b7fd" stroke-width="1" opacity=".32"/>
+    </pattern>
+    <pattern id="stars" width="287" height="162" patternUnits="userSpaceOnUse" fill="#98d8ff">
+      <circle cx="11" cy="23" r="1"/><circle cx="68" cy="54" r=".65"/>
+      <circle cx="143" cy="81" r="1.2"/><circle cx="234" cy="98" r=".7"/>
+      <circle cx="278" cy="64" r="1"/><circle cx="107" cy="137" r=".7"/>
+      <circle cx="166" cy="32" r=".7"/><circle cx="78" cy="116" r=".7"/>
+      <circle cx="243" cy="151" r="1.2"/><circle cx="219" cy="40" r=".5"/>
+    </pattern>
+    <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#70b8fc"/>
+    </pattern>
+    <pattern id="windows" width="35" height="40" patternUnits="userSpaceOnUse" stroke-width="2.3">
+      <path d="M0 2h9m6 0h3m4 0h8M4 7h4m2 0h3m4 0h8M0 12h5m5 0h4m8 0h9M2 17h19m7 0h5M0 22h4m6 0h6m6 0h6M6 27h8m3 0h6m6 0h4M0 32h15m3 0h3m5 0h5M4 37h7m11 0h10" stroke="#409cdd" stroke-dasharray="3 2"/>
+      <path d="M0 7h3m22 0h3M5 12h8m3 0h3M5 17h3m19 0h7M1 22h7m8 0h10M4 27h8m9 0h3M0 37h3m13 0h3m7 0h7" stroke="#ffd381" stroke-dasharray="3 2"/>
+      <path d="M5 2h3m10 0h7M15 17h3M11 22h3M20 32h12" stroke="#dffaff" stroke-dasharray="3 2"/>
+    </pattern>
+    <pattern id="panes" width="11" height="22" patternUnits="userSpaceOnUse">
+      <path d="M1 0v22m5-22v22" stroke="#86e2ff" stroke-width=".8"/>
+      <path d="M0 2h11M0 6h11M0 10h11M0 14h11M0 18h11" stroke="#021431"/>
+      <path d="M1 3h3m2 8h3m-8 8h3" stroke="#fce4a7" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="goldWindows" width="20" height="26" patternUnits="userSpaceOnUse">
+      <path d="M2 0v27M7 0v27m5-27v27m5-27v27" stroke="#ffba58" stroke-width="2" stroke-dasharray="3.4 1.8"/>
+      <path d="M1 3h3m2 6h3m3 5h2m2 5h4" stroke="#fff7bc" stroke-width="2"/>
+      <path d="M0 17h11M4 11h11M11 6h10" stroke="#102040" stroke-width="4"/>
+    </pattern>
+    <pattern id="ripples" width="145" height="27" patternUnits="userSpaceOnUse">
+      <path d="M0 2h33m12 0h37m20 0h20M20 6h40m10 0h66M0 9h70m26 0h44M18 13h38m8 0h24m17 0h41M4 18h27m7 0h99M1 24h24m29 0h32m15 0h35" stroke="#041632" stroke-width="2"/>
+      <path d="M4 4h20m40 0h19M3 15h42m19 0h8m41 0h21M40 21h26m8 0h41" stroke="#60beff" stroke-width=".7" opacity=".7"/>
+    </pattern>
+    <pattern id="cables" width="9" height="100" patternUnits="userSpaceOnUse">
+      <path d="M2 0v100" stroke="#ffcb80" stroke-width="1"/>
+    </pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="light"/>
+      <feMerge><feMergeNode in="light"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <g id="light">
+      <circle r="24" fill="url(#lamp)"/><circle r="2" fill="#fffce1"/>
+    </g>
+    <g id="block">
+      <path d="M0 0v-96h8v-7h19v7h13V0" fill="#061832"/>
+      <path d="M0-96h40V0H0z" fill="url(#windows)"/>
+      <path d="M2-96V0m25 0v-96" stroke="#369bf8" stroke-width="1.5" opacity=".8"/>
+      <path d="M27-94h13V0H27z" fill="#021434" opacity=".58"/>
+      <path d="M0-96h40m-32-7h19" stroke="#ffc56d"/>
+    </g>
+    <g id="district">
+      <use xlink:href="#block" transform="scale(.72 .75)"/>
+      <use xlink:href="#block" transform="translate(24) scale(.85 1.2)"/>
+      <use xlink:href="#block" transform="translate(54) scale(.67 1.06)"/>
+      <use xlink:href="#block" transform="translate(78) scale(1 .69)"/>
+      <use xlink:href="#block" transform="translate(109) scale(.78 1.45)"/>
+      <use xlink:href="#block" transform="translate(137) scale(.9 .88)"/>
+      <use xlink:href="#block" transform="translate(168) scale(.52 1.1)"/>
+      <use xlink:href="#block" transform="translate(181) scale(.85 .7)"/>
+    </g>
+    <g id="candle" fill="currentColor" stroke="currentColor">
+      <path d="M0-16v56" stroke-width="1.8"/><rect x="-4.5" width="9" height="27" rx=".7"/>
+    </g>
+    <g id="chart">
+      <use xlink:href="#candle" transform="translate(0 102) scale(1 .75)"/>
+      <use xlink:href="#candle" transform="translate(18 118) scale(1 .5)"/>
+      <use xlink:href="#candle" transform="translate(36 92) scale(1 1.3)"/>
+      <use xlink:href="#candle" transform="translate(54 79) scale(1 .5)"/>
+      <use xlink:href="#candle" transform="translate(72 86) scale(1 .7)"/>
+      <use xlink:href="#candle" transform="translate(90 69) scale(1 .55)"/>
+      <use xlink:href="#candle" transform="translate(108 30) scale(1 1.25)"/>
+      <use xlink:href="#candle" transform="translate(126 18) scale(1 .55)"/>
+      <use xlink:href="#candle" transform="translate(144 25) scale(1 1.1)"/>
+      <use xlink:href="#candle" transform="translate(162 54) scale(1 .5)"/>
+      <use xlink:href="#candle" transform="translate(180 32) scale(1 1.2)"/>
+      <use xlink:href="#candle" transform="translate(198 14) scale(1 .65)"/>
+      <use xlink:href="#candle" transform="translate(216 -12)"/>
+    </g>
+    <g id="junk-sail">
+      <path d="M-4 0Q-52-11-63-27Q-44-54-44-89Q-18-96-5-116Q-16-70-4 0Z" fill="url(#sail)" stroke="#ff8e42"/>
+      <path d="M-4 0Q-29-34-44-89M-4 0Q-20-60-5-116" stroke="#8c1b21" fill="none" opacity=".6"/>
+      <path d="M-62-28L-5-9M-56-40L-6-24M-51-52L-7-37M-48-65L-7-53M-45-77L-7-71M-44-89L-6-89M-25-98L-6-103" stroke="#4d1b27" stroke-width="2"/>
+      <path d="M-4-122V3" stroke="#041531" stroke-width="2.4"/>
+      <path d="M-5-121l-17 6 17-1" fill="#ffd277"/>
+    </g>
+  </defs>
+
+  <g id="panorama">
+    <rect width="1600" height="500" fill="url(#sky)"/>
+    <ellipse cx="1155" cy="346" rx="575" ry="291" fill="url(#dusk)"/>
+    <rect x="580" width="1020" height="340" fill="url(#stars)" opacity=".75"/>
+    <rect x="610" width="990" height="345" fill="url(#grid)" opacity=".4"/>
+    <path d="M602 361L641 287L743 245L773 218L798 227L860 185L889 196L942 233L978 251L1041 221L1071 247L1116 238L1171 300L1251 232L1296 276L1353 255L1390 271L1431 235L1489 256L1527 223L1584 192L1600 210V384H602Z" fill="#083772" opacity=".57"/>
+    <path d="M662 345L734 304L827 242L859 246L895 229L960 282L1021 247L1120 315L1236 274L1275 318L1466 276L1540 254L1600 239V380H662Z" fill="#0a2a57" opacity=".8"/>
+    <g id="market">
+      <use xlink:href="#chart" transform="translate(690 105) scale(1.03 1.12)" color="#48bbff" opacity=".37"/>
+      <use xlink:href="#chart" transform="translate(1370 60)" color="#56caff" opacity=".45"/>
+      <path d="M612 284L700 215L733 231L791 159L810 169L842 105L887 141L947 67L979 88L1007 57" fill="none" stroke="#73cfff" stroke-width="2" opacity=".55"/>
+      <path d="M1320 207L1364 179L1383 184L1424 135L1442 140L1478 84L1504 68L1531 105L1586 36L1612 42" fill="none" stroke="#81d9ff" stroke-width="2.3" filter="url(#glow)"/>
+      <path d="M701 249Q1000-24 1294 91T1656 12" fill="none" stroke="#f9c370" stroke-width="1.5" stroke-dasharray="2 6" opacity=".75"/>
+      <use xlink:href="#light" x="842" y="105"/>
+      <use xlink:href="#light" x="1586" y="36"/>
+      <use xlink:href="#light" x="1410" y="123"/>
+    </g>
+    <g opacity=".65">
+      <use xlink:href="#district" transform="translate(721 380) scale(.94 1.01)"/>
+      <use xlink:href="#district" transform="translate(899 381) scale(1 1.43)"/>
+      <use xlink:href="#district" transform="translate(1321 380) scale(-1.14 1.25)"/>
+      <use xlink:href="#district" transform="translate(1312 386) scale(1 1.36)"/>
+      <use xlink:href="#district" transform="translate(1513 386) scale(.83 1.64)"/>
+    </g>
+
+    <!-- Victoria Harbour: Two IFC and Bank of China Tower -->
+    <g id="ifc" transform="translate(921 0)">
+      <defs>
+        <path id="ifc-body" d="M0 383L2 215L6 207V161L11 155V129L17 117Q29 111 42 117L48 129V155L53 161V207L57 215L59 383Z"/>
+      </defs>
+      <use xlink:href="#ifc-body" fill="url(#glass)"/>
+      <use xlink:href="#ifc-body" fill="url(#panes)" opacity=".55"/>
+      <path d="M0 383L2 215L6 207V161L11 155V129L17 117L21 110M59 383L57 215L53 207V161L48 155V129L42 117L38 110M16 118L12 372M43 118L47 372M23 115L21 367M36 115L38 367" stroke="#8feaff" fill="none" stroke-width="1.8" filter="url(#glow)"/>
+      <path d="M10 136H49M7 166H52M4 213H55M2 261H57M0 331H59" stroke="#041d42" stroke-width="4"/>
+      <path d="M15 121H44M13 126H46M11 132H48M6 160H53M4 210H55M2 259H57" stroke="#ffe6aa" stroke-width="2" filter="url(#glow)"/>
+    </g>
+    <g id="bank-of-china">
+      <path d="M1050 139V64M1062 139V67" fill="none" stroke="#a1d6fd" stroke-width="2"/>
+      <path d="M1050 64v-5m12 8v-5" stroke="#ff9069" stroke-width="2" filter="url(#glow)"/>
+      <path d="M1015 379V224L1046 199V113L1080 143V224L1112 249V379Z" fill="#0c3062"/>
+      <path d="M1046 113L1080 143L1046 198ZM1015 224L1046 198V279ZM1046 279L1080 225V334ZM1080 225L1112 249L1080 279Z" fill="#1665b2"/>
+      <path d="M1046 113L1080 143V224L1112 249V379H1015V224L1046 199Z" fill="url(#panes)" opacity=".58"/>
+      <path d="M1046 113L1080 143V224L1112 249V379M1015 379V224L1046 198V113L1080 171L1046 198L1080 225L1046 279L1015 224M1015 279L1046 198V375M1080 225V375M1015 334L1046 279L1080 334L1112 279M1015 279L1046 334L1080 279L1112 334M1080 225L1112 279M1080 279L1112 249" fill="none" stroke="#b4edff" stroke-width="2.4" stroke-linejoin="round" filter="url(#glow)"/>
+    </g>
+    <g transform="translate(851 0)">
+      <path d="M0 366V233L23 204L46 233V366Z" fill="url(#bronze)"/>
+      <rect y="235" width="46" height="109" fill="url(#goldWindows)"/>
+      <path d="M0 362V233L23 204V174M23 204L46 233V362M23 205V360M0 234H46" stroke="#ffdb83" fill="none" stroke-width="2" filter="url(#glow)"/>
+      <use xlink:href="#light" x="23" y="174"/>
+    </g>
+    <use xlink:href="#block" transform="translate(1131 386) scale(.93 1.65)"/>
+    <use xlink:href="#block" transform="translate(1184 384) scale(.93 1.02)"/>
+    <path d="M1172 261V206L1186 168L1201 206V261Z" fill="url(#glass)" stroke="#87dfff"/>
+    <path d="M1186 136V244M1174 206H1199M1172 212H1201M1172 219H1201" stroke="#ffe7a6" filter="url(#glow)"/>
+    <use xlink:href="#light" x="1186" y="136"/>
+
+    <!-- Manhattan: graduated limestone setbacks and illuminated spire -->
+    <g id="empire-state" transform="translate(1288 0)">
+      <path d="M-53 383V244H-43V206H-35V143H-29V128H-22V115H-15V100H15V115H22V128H29V143H35V206H43V244H53V383Z" fill="url(#bronze)"/>
+      <path d="M-53 383V244H-43V206H-35V143H-29V128H-22V115H-15V100H15V115H22V128H29V143H35V206H43V244H53V383Z" fill="url(#goldWindows)" opacity=".8"/>
+      <path d="M-47 358V246M-41 355V208M-35 300V144M-28 320V129M-22 320V116M-14 320V103M-7 320V104M0 320V102M7 320V104M14 320V103M22 320V116M28 320V129M35 300V144M41 355V208M47 358V246" stroke="#100f24" stroke-width="2.5" opacity=".8"/>
+      <path d="M-25 127H25M-33 144H33M-22 116H22M-43 207H-34M34 207H43M-53 245H-43M43 245H53" stroke="#ffd06b" stroke-width="2.6" filter="url(#glow)"/>
+      <path d="M-15 104H15L9 93V81L4 77L2 48H-2L-4 77L-9 81V93Z" fill="url(#foil)" filter="url(#glow)"/>
+      <path d="M0 27V94M-12 99H12M-14 106H14M-19 118H19M-31 140V260M-18 116V255M18 116V255M31 140V260" stroke="#ffe19b" stroke-width="2" filter="url(#glow)"/>
+      <path d="M-9 82H9M-9 87H9M-10 94H10M-14 101H14" stroke="#7f4229" stroke-width="2"/>
+      <use xlink:href="#light" y="27"/>
+    </g>
+    <use xlink:href="#block" transform="translate(1361 383) scale(1 1.85)"/>
+    <use xlink:href="#block" transform="translate(1512 383) scale(1.24 1.58)"/>
+    <use xlink:href="#district" transform="translate(706 390) scale(1 .82)"/>
+    <use xlink:href="#district" transform="translate(1127 391) scale(-1 .62)"/>
+    <use xlink:href="#district" transform="translate(1114 391) scale(1 .72)"/>
+    <use xlink:href="#district" transform="translate(1326 390) scale(.83 .73)"/>
+    <use xlink:href="#district" transform="translate(1499 391) scale(.89 .8)"/>
+    <path d="M730 382H1600" stroke="#061226" stroke-width="15"/>
+    <path d="M704 386H1600" stroke="#ffb849" stroke-width="3" stroke-dasharray="12 6 3 3 33 5 15 2" filter="url(#glow)"/>
+    <path d="M704 379H1600" stroke="#b2f4ff" stroke-width="2" stroke-dasharray="2 4 26 7 5 3 14 6" filter="url(#glow)"/>
+
+    <!-- Brooklyn Bridge -->
+    <g id="bridge">
+      <path d="M1094 363Q1345 328 1430 196L1430 312L1094 370ZM1490 184Q1542 234 1620 229V292L1490 305Z" fill="url(#cables)" opacity=".66"/>
+      <path d="M1094 363Q1345 328 1430 196M1094 363Q1348 338 1484 187Q1542 234 1620 229M1434 195Q1529 244 1610 242" stroke="#ffc264" fill="none" stroke-width="2.4" filter="url(#glow)"/>
+      <path d="M1094 363Q1345 328 1430 196M1094 363Q1348 338 1484 187Q1542 234 1620 229" stroke="#fffbe1" fill="none" stroke-width="3.6" stroke-dasharray="2 8"/>
+      <path d="M1424 389V190L1493 180V389H1479V246Q1479 232 1471 226Q1463 234 1463 247V389H1453V250Q1453 234 1445 230Q1437 236 1437 251V389Z" fill="#0b1729" stroke="#a47244" stroke-width="2"/>
+      <path d="M1417 208L1499 197M1419 194L1497 183M1425 383V209M1438 304V248Q1438 236 1445 230Q1452 235 1452 248M1463 294V247Q1463 234 1471 226Q1478 232 1478 244" fill="none" stroke="#ffd38b" stroke-width="2.6" filter="url(#glow)"/>
+      <path d="M1431 219L1487 211M1431 226L1487 218M1431 233L1440 232M1482 229L1488 228M1425 336H1492M1425 354H1492" fill="none" stroke="#77533c" stroke-width="2"/>
+      <path d="M1080 361L1625 278V307L1080 369Z" fill="#031229"/>
+      <path d="M1080 362L1625 279M1080 369L1625 306" stroke="#ffb047" stroke-width="2.5" filter="url(#glow)"/>
+      <path d="M1080 364L1625 283" stroke="#ffeca9" stroke-width="3.5" stroke-dasharray="4 6"/>
+      <use xlink:href="#light" x="1424" y="191"/>
+      <use xlink:href="#light" x="1493" y="181"/>
+    </g>
+
+    <g id="harbour">
+      <rect y="390" width="1600" height="110" fill="url(#water)"/>
+      <g filter="url(#blur)" opacity=".84">
+        <path d="M770 390H1600" stroke="#ffcd87" stroke-width="7"/>
+        <path d="M898 391l-5 50m38-51 5 65m16-65-6 69m130-69-10 80m39-80-2 49m248-49 4 50m159-50-7 68m66-68 10 61" stroke="#38d3ff" stroke-width="13"/>
+        <path d="M800 390l4 80m62-80 13 79m105-79-10 41m162-41-7 78m62-78 7 57m66-57-5 62m29-62 7 97m19-97 7 43m100-43-8 77m67-77-9 66m81-66 9 71" stroke="#f29c49" stroke-width="11"/>
+      </g>
+      <path d="M764 396H1599M790 404H1550M821 410H1588M878 423H1594M905 439H1560" stroke="#ffe0a2" stroke-width="2.1" stroke-dasharray="13 26 17 63 4 11 9 7 14 38 26 33"/>
+      <path d="M790 399H1561M806 407H1599M826 419H1600M923 432H1556M850 455H1588M959 468H1500" stroke="#42bfff" stroke-width="2" stroke-dasharray="38 73 13 16 17 22 6 10 34 89"/>
+      <rect y="390" width="1600" height="110" fill="url(#ripples)" opacity=".82"/>
+    </g>
+    <g id="light-trails" fill="none" stroke="url(#beam)">
+      <path d="M258 502C497 432 632 541 899 396S1300 468 1600 448" stroke-width="2" opacity=".4"/>
+      <path d="M353 502C568 430 703 512 931 413S1172 501 1500 465" stroke-width="2.4" opacity=".85" filter="url(#glow)"/>
+      <path d="M409 512C612 431 786 520 956 439S1211 523 1420 464" stroke-width="1.3" opacity=".62"/>
+    </g>
+    <g id="junk" transform="translate(1033 427)">
+      <path d="M-140 4l35 6 136-3 60-3 49 6" fill="none" stroke="#97dcff" stroke-width="1.5"/>
+      <use xlink:href="#junk-sail" transform="translate(-61 -8) scale(.63)"/>
+      <use xlink:href="#junk-sail" transform="translate(2 -12) scale(.98)"/>
+      <use xlink:href="#junk-sail" transform="translate(46 -10) scale(.61)"/>
+      <path d="M-127-12Q-81 0-25-5L67-15L48 5Q-27 15-111 3Z" fill="#030d22" stroke="#452138" stroke-width="1.6"/>
+      <path d="M-72-5L-68-14H20L30-6V-1Z" fill="#091428"/>
+      <path d="M-69-9H25" stroke="#ffb854" stroke-width="4" stroke-dasharray="6 4" filter="url(#glow)"/>
+      <path d="M-112-6Q-70 4 58-9" stroke="#ffbe67" fill="none" stroke-width="1.6"/>
+      <path d="M-70 15H37M-56 21H49M-82 27H16M-51 34h33" stroke="#ff683e" stroke-width="3" stroke-dasharray="12 4 8 8" opacity=".8" filter="url(#glow)"/>
+    </g>
+  </g>
+  <g id="backdrop">
+    <rect width="960" height="500" fill="url(#shade)"/>
+    <rect width="705" height="500" fill="url(#grid)" opacity=".12"/>
+    <path fill="url(#dots)" opacity=".18" d="M311 66L350 52L394 58L437 38L456 51L488 42L499 28L533 37L561 19L594 31L616 22L631 35L641 25L690 31L712 55L755 61L728 77L698 70L666 107L656 91L621 100L626 122L611 137L598 162L586 189L557 198L539 229L521 203L510 162L473 146L456 155L422 143L407 168L391 132L361 135L334 117L310 122L297 107L325 89ZM416 164L473 177L499 218L464 279L432 288L421 254L401 223L379 222L366 197L381 176Z"/>
+    <path d="M0 462Q180 378 440 460T865 429" fill="none" stroke="#2774bd" stroke-width="1.3" opacity=".4"/>
+    <path d="M0 489Q174 405 439 474T904 435" fill="none" stroke="#2988cf" stroke-width="1.5" opacity=".5"/>
+  </g>
+  <g id="lettering" font-family="'Noto Sans SC','Microsoft YaHei','PingFang SC',sans-serif">
+    <g id="logo" transform="translate(78 56)">
+      <path d="M0 40L14 19V37ZM18 36V16L32 5V32ZM36 31V3L51 0V27Z" fill="#f3c57a"/>
+      <path d="M0 49Q16 38 32 39T58 29Q53 45 32 45T0 49Z" fill="#56c6ff"/>
+      <path d="M10 54Q20 48 34 49T54 43Q48 53 33 53T10 54Z" fill="#f3c57a"/>
+    </g>
+    <g id="cities" font-family="Arial,sans-serif" font-size="21" font-weight="bold" letter-spacing="4" fill="#f8d899">
+      <text x="156" y="93">HONG KONG</text>
+      <path d="M337 85h43" stroke="#cca267" stroke-width="1.5"/>
+      <text x="404" y="93">NEW YORK</text>
+    </g>
+    <text id="headline" x="73" y="238" font-size="98" font-weight="800" letter-spacing="3" fill="url(#foil)">港美股投资指南</text>
+    <text id="subtitle" x="80" y="313" font-size="37" font-weight="500" letter-spacing="3" fill="#e4f2ff">从一张银行卡开始，探索全球投资</text>
+    <g id="topics" font-size="25" letter-spacing="2" fill="#c6e6ff" font-weight="500">
+      <g stroke="#69ccff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" fill="none">
+        <rect x="82" y="381" width="31" height="22" rx="4"/>
+        <path d="M83 388h29m-24 9h7M263 386h29l-7-7m7 19h-29l7 7M446 405v-25m0 25h30m-23-6v-7m8 7v-12m8 12v-20"/>
+        <path d="M626 380q8-2 15 3 7-5 15-3v23q-8-2-15 3-7-5-15-3ZM641 383v23"/>
+      </g>
+      <text x="126" y="402">港卡办理</text>
+      <text x="306" y="402">跨境资金</text>
+      <text x="488" y="402">证券账户</text>
+      <text x="670" y="402">投资入门</text>
+    </g>
+  </g>
+</svg>

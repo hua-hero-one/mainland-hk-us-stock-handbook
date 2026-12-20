@@ -1,130 +1,75 @@
-# 大陆居民开通港美股攻略手册
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/branding/banner-mobile.png">
+  <img src="assets/branding/banner.png" width="100%" alt="港美股投资指南｜从一张银行卡开始，探索全球投资。港卡办理、跨境资金、证券账户、投资入门。">
+</picture>
 
-> 面向中国大陆居民（持中国内地身份证/居民身份证）开设香港与美国股票账户的实操手册。
-> 覆盖：行前准备 → 开户 → 入金 → 交易 → 费用 → 税务与合规 → 风险。
+**[新手入门](docs/start/README.md)** · [银行对比](docs/banks/README.md) · [问题速查](docs/help/README.md) · [完整目录](SUMMARY.md)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Docs](https://img.shields.io/badge/docs-13%20chapters-007ec6)](SUMMARY.md)
-[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Last Update](https://img.shields.io/badge/last--update-2026--11-blue)](docs/12-sources.md#4-更新记录changelog)
+# 第一次来，需要先办港卡吗？
 
-> ⚠️ **注意：开户前先看网络环境**
-> 部分券商与银行的 App、开户页面、验证码接口在**内地网络下无法完成提交**——典型表现是提交后一直转圈、验证码收不到、上传证件失败、提示"当前地区不支持"。
-> 解决方式是**全局模式 + 境外节点**；但请注意：**居住地址与税务居民身份仍须如实填写**，网络环境只解决"打不打得开"，不解决"能不能如实申报"。
-> 👉 [13 网络环境与全局模式](docs/13-network-environment.md)
+对中国内地居民来说，通过 **[港股通](docs/start/stock-connect.md)** 买指定港股，或通过 **[境内 QDII 基金](docs/start/qdii.md)** 投资海外市场，通常都不用另办境外银行卡。
 
-微信交流：**[跨境通](#联系与交流)**（广东 · 深圳）—— 有开户实操问题可直接问。
+如果你还需要在香港或澳门收付款，先把银行账户办好，再看这笔钱能用在哪里。
 
----
+## 🧭 按你的进度往下读
 
-## 这是什么
+### ① 还没办卡，先选银行、备材料
 
-这是一份**可执行的操作手册**，不是"暴富指南"。
+先看能在哪里申请、是否要到场激活，以及长期使用要花多少钱。
 
-内容围绕一个具体问题展开：**我是中国大陆居民，我想买港股/美股，应该怎么一步步做？**
+**[对比 6 家银行 →](docs/banks/README.md)**　[出发前材料清单](docs/banks/documents.md)　[住址证明](docs/banks/documents.md#address)
 
-回答里会明确区分三类东西：
+香港：[汇丰](docs/banks/hsbc.md) · [中银香港](docs/banks/bochk.md) · [恒生](docs/banks/hang-seng.md) · [众安](docs/banks/za.md) · [汇立](docs/banks/welab.md)
 
-| 标记 | 含义 |
+澳门：[蚂蚁银行](docs/banks/ant-macau.md)
+
+### ② 已经有卡，确认账户能用、资金用途允许
+
+能登录银行 App，不一定已经开通转账。先查收付款功能、币种和限额，再核对资金从哪里来、付给谁、用来做什么。
+
+**[核对资金用途 →](docs/funding/README.md)**　[跨境支付通](docs/funding/payment-connect.md)　[SWIFT 电汇](docs/funding/swift.md)
+
+> [!IMPORTANT]
+> **每年等值 5 万美元的个人购汇便利化额度，不能用来买境外股票。** 转到自己的港卡也不改变用途限制。没有符合规定的资金渠道，先看[境内投资方式](docs/start/README.md)。[外汇局原文](https://www.safe.gov.cn/tianjin/2018/0628/920.html)
+
+### ③ 资金条件已核实，再看证券服务资格
+
+境外持牌和获准在境内提供证券服务是两件事。对照合同上的公司全名、服务地区和账户通知，确认能办理哪些业务。
+
+**[核对机构与权限 →](docs/brokers/README.md)**　[账户受限怎么办](docs/help/README.md#restricted)
+
+### ④ 已有可用账户，读懂交易和账单
+
+[港美股交易时间与订单](docs/trading/README.md) · [算一笔买卖的费用](docs/trading/fees.md) · [提款与销户](docs/management/README.md) · [境外所得申报](docs/management/tax.md)
+
+## 🔎 遇到问题？
+
+| 我遇到的情况 | 先查这里 |
 | --- | --- |
-| ✅ **合规路径** | 有监管依据、可解释、可复述的正规做法 |
-| ⚠️ **灰色地带** | 有人这么做，但监管状态不明或随时可能收紧，风险由个人承担 |
-| 🚫 **红线** | 明确违法或高概率导致冻卡/清退/立案，不要碰 |
+| 不去香港，能把账户办好吗？ | [汇丰申请与激活](docs/banks/hsbc.md#location) |
+| 手机读不出证件，收不到验证码 | [App 排查清单](docs/help/network.md) |
+| 银行要求补件或拒绝申请 | [核对资料与复核](docs/help/README.md#documents) |
+| 钱已扣，收款人还没收到 | [按回单追查进度](docs/help/README.md#transfer) |
+| 卖出后有余额，为什么不能提现？ | [可取金额与交收](docs/management/README.md#withdrawal) |
+| 收到解冻、补税或转款通知 | [辨别诈骗与止付](docs/help/security.md) |
 
-## 阅读顺序
-
-新读者建议按 `01 → 13` 顺序读一遍（约 40 分钟）。急用可以直接跳到：
-
-- 只想开港股 → [03 港股开户](docs/03-hk-account.md) + [05 入金](docs/05-funding.md)
-- 只想开美股 → [04 美股开户](docs/04-us-account.md) + [05 入金](docs/05-funding.md)
-- 已有账户，出金/被限额 → [05 出金](docs/05-funding.md#funding-4-withdrawal) + [09 风险](docs/09-risks.md)
-- 担心税务/合规 → [08 税务与合规](docs/08-tax-compliance.md)
-- 纯对比选券商 → [06 券商对比](docs/06-brokers.md) + [07 费用拆解](docs/07-fees.md)
-
-## 目录
-
-| 编号 | 文档 | 一句话说明 |
-| --- | --- | --- |
-| 01 | [总览：三条路线怎么选](docs/01-overview.md) | 路线对比表 + 决策树 + 全流程 6 步 |
-| 02 | [行前准备：证件与材料](docs/02-prepare.md) | 材料清单、地址证明怎么开、常见驳回原因 |
-| 03 | [港股开户攻略](docs/03-hk-account.md) | 香港券商开户全流程、交易权限、港股 vs 港股通 |
-| 04 | [美股开户攻略](docs/04-us-account.md) | 境外券商开户、W-8BEN、股息预扣、出金 |
-| 05 | [入金与出金通道](docs/05-funding.md) | 购汇、跨境汇款路径图、限额、手续费对比 |
-| 06 | [券商对比与选择](docs/06-brokers.md) | 五类券商横评、选择决策清单 |
-| 07 | [费用拆解](docs/07-fees.md) | 港股/美股/换汇/提现逐项成本 + 真实算例 |
-| 08 | [税务与合规](docs/08-tax-compliance.md) | CRS、个税申报、外汇红线、监管红线 |
-| 09 | [风险与避坑](docs/09-risks.md) | 7 类风险 + 诈骗识别清单 |
-| 10 | [常见问题 FAQ](docs/10-faq.md) | 25 条高频问答 |
-| 11 | [术语表](docs/11-glossary.md) | 80+ 术语中英对照 |
-| 12 | [信息来源与更新记录](docs/12-sources.md) | 官方出处 + 变更日志 |
-| 13 | [网络环境与全局模式](docs/13-network-environment.md) | 内地网络下的技术阻断、全局 vs 规则、**IP 与申报信息自洽原则** |
-
-## 实战攻略集（按券商 / 银行逐个拆解）
-
-手册讲通用逻辑，攻略集讲**具体某一家**——点哪个 App、填什么、按什么顺序、哪里会卡住。共 13 篇，覆盖券商开户、香港银行开户、资金通道与用卡：
-
-| # | 攻略 | 覆盖 |
-| --- | --- | --- |
-| 01 | [致富证券（Chief Group）港美股开户（美股免佣）](docs/guides/01-broker-chief.md) | 内地身份证全线上开户 |
-| 02 | [盈立证券（uSmart）港美股开户](docs/guides/02-broker-usmart.md) | 仍开放内地身份证开户的少数券商 |
-| 03 | [汇丰香港 HSBC ONE 线上开户](docs/guides/03-bank-hsbc.md) | 30 分钟提交流程 |
-| 04 | [中国银行香港 BOCHK 线上开户](docs/guides/04-bank-bochk.md) | 免排队 + 4 天后额度 20 万/日 |
-| 05 | [恒生银行 Mobile App 开户](docs/guides/05-bank-hang-seng.md) | 秒批出账号、NFC 读证件 |
-| 06 | [众安银行 ZA Bank 开户](docs/guides/06-bank-virtual-zabank.md) | 5 分钟、0 门槛 |
-| 07 | [汇立银行 WeLab Bank 开户](docs/guides/07-bank-virtual-welab.md) | 纯线上 + 新客福利 |
-| 08 | [兴业寰宇卡 + SWIFT 电汇](docs/guides/08-transfer-swift.md) | 汇率折扣、免手续费、SWIFT 代码表 |
-| 09 | [跨境支付通](docs/guides/09-crossborder-payment.md) | 人民币↔港币秒到账 |
-| 10 | [汇丰蓝狮子借记卡](docs/guides/10-card-blue-lion.md) | 12 币种免转换费 + 返现 + 取现成本 |
-| 11 | [2025–2026 港卡新规与材料总表](docs/guides/11-rules-2026.md) | 材料"3+2"、银行选择分层 |
-| 12 | [复星国际证券（Fosun）港美股开户（免佣）](docs/guides/12-broker-fosun.md) | 复星系持牌券商，SFC AAF432 |
-| 13 | [澳门蚂蚁银行（Ant Bank Macao）开户](docs/guides/13-bank-ant-macau.md) | 澳门金管局持牌银行，1 分钟开户，账户内直接做港美股 |
-
-👉 [进入攻略集索引](docs/guides/README.md)
-
-## 三句话版本
-
-1. **港股最容易，美股次之，但"开户"从来不是瓶颈，"入金"才是。**
-   99% 的翻车发生在钱怎么出去、怎么回来，而不是怎么填表。
-
-2. **资金必须走"银行 → 银行"的路。**
-   内地购汇 → 香港同名银行账户 → 券商。这条路慢一点，但经得起查。任何"地下钱庄""对敲换汇""虚拟货币出金"都是 🚫 红线。
-
-3. **一切都可能变。**
-   港美股开户政策近几年高频调整，本手册写的每一条具体政策都可能已经过期。**动手前请去 [12 信息来源](docs/12-sources.md) 列出的官方渠道确认最新口径。**
+**[全部问题](docs/help/README.md)**　·　[图文攻略](docs/guides/README.md)　·　[术语中英对照](docs/reference/glossary.md)　·　[官方查询入口](docs/reference/README.md)
 
 ## 联系与交流
 
-<p align="center">
-  <img src="assets/wechat-qr.jpg" alt="微信二维码：跨境通" width="240">
-</p>
+发现内容变动？[提交纠错](https://github.com/hua-hero-one/mainland-hk-us-stock-handbook/issues/new) 时请附上页面、日期和官方链接。
 
-扫码添加好友。实操问题、账户卡审、汇率与资金路径都可以直接问。
+<details>
+<summary>微信交流 · 跨境通（展开二维码）</summary>
 
-| 你想解决什么 | 建议 |
-| --- | --- |
-| 不知道选哪家券商 / 哪家银行 | 先读 [攻略集索引](docs/guides/README.md)，再带着具体场景来问 |
-| 攻略里没写到的开户细节 | 直接微信问，比如某家 App 的某个入口在哪 |
-| 卡在审核、缺材料、填错字段 | 拍照发过来，一起看怎么改 |
-| 资金怎么出去、怎么回来 | 先读 [05 入金与出金](docs/05-funding.md)，再问 |
+<img src="assets/wechat-qr.jpg" width="220" alt="跨境通微信二维码">
 
-> ⚠️ **不提供代客理财、不做资金代汇**——这两件事本手册反复标 🚫，这里也一样。
->
-> 涉及具体投资决策与个人税务情况请自行判断；本手册与微信咨询都不构成投资建议。
+欢迎交流用卡经验。请勿发送证件、账号或验证码。这里不代办开户、不代汇款、不代客理财。
+
+</details>
 
 ## 免责声明
 
-- 本手册为**技术科普与经验整理**，不构成投资建议、法律意见或税务意见。
-- 证券投资有风险，可能损失全部本金。历史业绩不代表未来表现。
-- 涉及外汇、税务的规则以国家外汇管理局、中国证监会、国家税务总局及开户地监管机构的**最新官方口径**为准。
-- 涉及具体券商的产品条款、费率与准入政策，以该券商**开户前公示的最新版本**为准。
-- 请勿依据本手册规避任何监管要求。使用境外平台前请自行评估合规风险，必要时咨询持牌律师或税务师。
+本手册整理公开资料与操作经验，不构成投资、法律或税务建议。证券投资可能损失本金。办理前请查阅适用于你的最新规则及机构条款。
 
-## 参与贡献
-
-发现内容过时、有错漏、或有更好的实践？请读 [CONTRIBUTING.md](CONTRIBUTING.md)。
-
-尤其欢迎补充：**某一类券商的开户实测记录**、**某条跨境汇款路径的到账时效**、**具体被驳回的原因**。这类一手信息最有价值。
-
-## 许可
-
-[MIT License](LICENSE) © mainland-hk-us-stock-handbook contributors
+[更新记录](CHANGELOG.md) · [推广与利益关系披露](DISCLOSURE.md) · [参与贡献](CONTRIBUTING.md) · [MIT License](LICENSE)

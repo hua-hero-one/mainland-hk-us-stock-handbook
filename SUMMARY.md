@@ -1,110 +1,42 @@
-# Summary
+# 港美股投资指南 · 完整目录
 
-* [首页](README.md)
+[返回首页](README.md) · [找图文教程](docs/guides/README.md) · [我遇到了问题](docs/help/README.md)
 
-## 01 总览
+## 要不要办卡？
 
-* [三条路线怎么选](docs/01-overview.md)
-  * [路线 A：内地券商港股通](docs/01-overview.md#route-a-hk-stock-connect)
-  * [路线 B：香港券商账户（港股 + 可选美股）](docs/01-overview.md#route-b-hk-broker)
-  * [路线 C：境外券商直接开户（含美股）](docs/01-overview.md#route-c-offshore-broker)
-  * [全流程六步](docs/01-overview.md#full-process-six-steps)
-  * [决策树](docs/01-overview.md#decision-tree)
+- [按用途选择：在境内投资，还是到境外收付款？](docs/start/README.md)
+  - [港股通：资格、标的与人民币交收](docs/start/stock-connect.md)
+  - [QDII 基金：投资范围、申赎与溢价](docs/start/qdii.md)
 
-## 02 行前准备
+## 需要境外银行服务
 
-* [证件与材料清单](docs/02-prepare.md#prepare-1-documents)
-* [住址证明怎么开](docs/02-prepare.md#prepare-2-address-proof)
-* [香港银行账户预开](docs/02-prepare.md#prepare-3-hk-bank)
-* [网络与设备](docs/02-prepare.md#prepare-4-network)
-* [常见驳回原因](docs/02-prepare.md#prepare-5-rejections)
+- [银行对比与开户后的自检](docs/banks/README.md)
+  - [证件、住址证明、出入境记录与行前清单](docs/banks/documents.md)
+  - 香港银行：[汇丰 One](docs/banks/hsbc.md) · [中银香港](docs/banks/bochk.md) · [恒生](docs/banks/hang-seng.md)
+  - 香港数字银行：[众安](docs/banks/za.md) · [汇立](docs/banks/welab.md)
+  - 澳门银行：[蚂蚁银行](docs/banks/ant-macau.md)
+  - 用卡：[汇丰蓝狮子](docs/banks/blue-lion.md) · [汇立绑微信和支付宝](docs/banks/welab.md#wallet)
+- [资金用途与转账工具](docs/funding/README.md)
+  - [购汇额度与用途](docs/funding/README.md#quota) · [FPS 与 eDDA](docs/funding/README.md#local)
+  - [跨境支付通](docs/funding/payment-connect.md) · [SWIFT 电汇与费用](docs/funding/swift.md)
 
-## 03 港股开户
+## 核实证券服务后再看交易
 
-* [开户方式](docs/03-hk-account.md#hk-1-methods)
-* [开户全流程](docs/03-hk-account.md#hk-2-flow)
-* [交易权限](docs/03-hk-account.md#hk-3-permissions)
-* [港股 vs 港股通](docs/03-hk-account.md#hk-4-vs-connect)
-* [账户维护](docs/03-hk-account.md#hk-5-maintenance)
+- [证券服务资格、账户类型与存量业务](docs/brokers/README.md)
+  - [机构名称、牌照及收费表核查](docs/brokers/institutions.md)
+- [市场与交易](docs/trading/README.md)
+  - [港股、整手与碎股](docs/trading/README.md#hk) · [美股与夏令时](docs/trading/README.md#us)
+  - [限价单与市价单](docs/trading/README.md#orders) · [费用与算例](docs/trading/fees.md)
+- [账户维护、提款和销户](docs/management/README.md)
+  - [CRS 与境外所得申报](docs/management/tax.md) · [W-8BEN 与股息预扣](docs/management/w8ben.md)
 
-## 04 美股开户
+## 出现问题时
 
-* [开户方式](docs/04-us-account.md#us-1-routes)
-* [W-8BEN 怎么填](docs/04-us-account.md#us-2-w8ben)
-* [开户全流程](docs/04-us-account.md#us-3-flow)
-* [股息预扣与税收协定](docs/04-us-account.md#us-4-withholding)
-* [出金](docs/04-us-account.md#us-5-withdrawal)
-* [开户被拒原因](docs/04-us-account.md#us-6-rejections)
+- [常见问题与处理顺序](docs/help/README.md)：[补件](docs/help/README.md#documents) · [转账未到账](docs/help/README.md#transfer) · [账户受限](docs/help/README.md#restricted)
+- [手机银行、定位与验证码](docs/help/network.md)
+- [识别假客服与账户风险](docs/help/security.md)
 
-## 05 入金与出金
+## 资料与维护
 
-* [购汇与额度](docs/05-funding.md#funding-1-quota)
-* [入金路径图](docs/05-funding.md#funding-2-paths)
-* [跨境汇款实操](docs/05-funding.md#funding-3-wire)
-* [出金回内地](docs/05-funding.md#funding-4-withdrawal)
-* [换汇成本](docs/05-funding.md#funding-5-fx-cost)
-* [限额速查](docs/05-funding.md#funding-6-limits)
-
-## 06 券商对比
-
-* [五类券商](docs/06-brokers.md#brokers-1-comparison)
-* [选择决策清单](docs/06-brokers.md#brokers-2-checklist)
-
-## 07 费用拆解
-
-* [港股成本](docs/07-fees.md#fees-1-hk)
-* [美股成本](docs/07-fees.md#fees-2-us)
-* [最低收费陷阱](docs/07-fees.md#fees-3-minimum)
-* [真实算例](docs/07-fees.md#fees-4-examples)
-
-## 08 税务与合规
-
-* [CRS 信息交换](docs/08-tax-compliance.md#tax-1-crs)
-* [中国税务居民与个税](docs/08-tax-compliance.md#tax-2-china-residency)
-* [香港税务](docs/08-tax-compliance.md#tax-3-hk)
-* [美国税务](docs/08-tax-compliance.md#tax-4-us)
-* [外汇红线](docs/08-tax-compliance.md#tax-5-fx-redlines)
-* [监管红线](docs/08-tax-compliance.md#tax-6-regulatory)
-
-## 09 风险与避坑
-
-* [七类风险](docs/09-risks.md#risks-1-seven)
-* [诈骗识别](docs/09-risks.md#risks-2-fraud)
-* [止损与仓位](docs/09-risks.md#risks-3-position)
-
-## 10-12 附录
-
-* [常见问题 FAQ](docs/10-faq.md)
-* [术语表](docs/11-glossary.md)
-* [信息来源与更新记录](docs/12-sources.md)
-
-## 13 网络环境与全局模式
-
-* [为什么需要：技术性阻断](docs/13-network-environment.md#一为什么需要技术性阻断)
-* [全局模式 vs 规则模式](docs/13-network-environment.md#二全局模式-vs-规则模式)
-* [IP 与申报信息必须自洽](docs/13-network-environment.md#三核心原则网络环境与申报信息必须自洽)
-* [各平台实际表现](docs/13-network-environment.md#四各平台实际表现)
-* [实操清单](docs/13-network-environment.md#五实操清单)
-* [红线清单](docs/13-network-environment.md#六-红线清单)
-
-## 实战攻略集
-
-* [攻略集索引](docs/guides/README.md)
-  * 券商开户
-    * [致富证券（Chief Securities）](docs/guides/01-broker-chief.md)
-    * [盈立证券（uSmart）](docs/guides/02-broker-usmart.md)
-    * [复星国际证券（Fosun）](docs/guides/12-broker-fosun.md)
-  * 传统银行开户
-    * [汇丰香港 HSBC ONE](docs/guides/03-bank-hsbc.md)
-    * [中国银行香港 BOCHK](docs/guides/04-bank-bochk.md)
-    * [恒生银行 Mobile App](docs/guides/05-bank-hang-seng.md)
-  * 虚拟银行
-    * [众安银行 ZA Bank](docs/guides/06-bank-virtual-zabank.md)
-    * [汇立银行 WeLab Bank](docs/guides/07-bank-virtual-welab.md)
-    * [澳门蚂蚁银行 Ant Bank (Macao)](docs/guides/13-bank-ant-macau.md)
-  * 资金与用卡
-    * [兴业寰宇卡 + SWIFT 电汇](docs/guides/08-transfer-swift.md)
-    * [跨境支付通](docs/guides/09-crossborder-payment.md)
-    * [汇丰蓝狮子借记卡](docs/guides/10-card-blue-lion.md)
-  * 总览
-    * [2025–2026 港卡新规与材料总表](docs/guides/11-rules-2026.md)
+- [官方资料与联系方式](docs/reference/README.md) · [术语表](docs/reference/glossary.md)
+- [版本记录](CHANGELOG.md) · [推广披露](DISCLOSURE.md) · [贡献指南](CONTRIBUTING.md) · [许可](LICENSE)
