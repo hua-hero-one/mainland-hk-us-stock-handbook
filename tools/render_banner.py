@@ -30,34 +30,33 @@ def main():
         logo = page.locator("#logo").inner_html()
         (ART / "logo.svg").write_text(
             '<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 -5 64 64" '
-            'role="img" aria-label="跨境通">' + logo + "</svg>\n",
+            'role="img" aria-label="港美股投资指南">' + logo + "</svg>\n",
             encoding="utf-8",
         )
 
-        page.set_viewport_size({"width": 900, "height": 940})
+        page.set_viewport_size({"width": 900, "height": 860})
         page.evaluate("""() => {
           const svg = document.documentElement;
           svg.setAttribute('width', 900);
-          svg.setAttribute('height', 940);
-          svg.setAttribute('viewBox', '0 0 900 940');
+          svg.setAttribute('height', 860);
+          svg.setAttribute('viewBox', '0 0 900 860');
           svg.insertAdjacentHTML('afterbegin', `
-            <rect width="900" height="440" fill="#03102b"/>
-            <rect width="900" height="440" fill="url(#grid)" opacity=".15"/>`);
+            <rect width="900" height="360" fill="#03102b"/>
+            <rect width="900" height="360" fill="url(#grid)" opacity=".15"/>`);
           document.getElementById('backdrop').remove();
           const move = (id, t) => document.getElementById(id).setAttribute('transform', t);
           const center = (id, scale, baseline) => {
             const {x, width} = document.getElementById(id).getBBox();
             const left = 450 - (x + width / 2) * scale;
-            const y = Number(document.getElementById(id).getAttribute('y') || 411);
+            const y = Number(document.getElementById(id).getAttribute('y'));
             move(id, `translate(${left} ${baseline - y * scale}) scale(${scale})`);
           };
-          move('panorama', 'translate(-700 440)');
+          move('panorama', 'translate(-700 360)');
           move('logo', 'translate(106 27) scale(1.1)');
           move('cities', 'translate(20 -25) scale(1.1)');
-          center('headline', 1.1, 228);
-          center('subtitle', 1.15, 306);
-          center('cards', 1.34, 366);
-          center('services', 1.34, 420);
+          center('headline', 1.1, 205);
+          center('subtitle', 1.12, 278);
+          center('topics', 1.1, 336);
         }""")
         export(page, "banner-mobile.png")
         browser.close()

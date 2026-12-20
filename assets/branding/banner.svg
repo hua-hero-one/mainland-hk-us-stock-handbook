@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="500" viewBox="0 0 1600 500" role="img" aria-labelledby="title desc">
-  <title id="title">跨境通｜香港银行开户咨询及现场协助</title>
-  <desc id="desc">港卡、澳门卡、美卡，港美股券商、跨境支付与 Web3。维港帆船驶过香港与纽约相连的夜景。</desc>
+  <title id="title">港美股投资指南</title>
+  <desc id="desc">从境外银行卡到全球投资的实用手册。维港帆船驶过香港与纽约相连的夜景。</desc>
   <defs>
     <linearGradient id="sky" x2="0" y2="1">
       <stop stop-color="#03102b"/>
@@ -283,30 +283,8 @@
       <text x="390" y="82">MACAO</text>
       <text x="568" y="82">NEW YORK</text>
     </g>
-    <text id="headline" x="74" y="246" font-size="134" font-weight="800" letter-spacing="14" fill="url(#foil)">跨境通</text>
-    <text id="subtitle" x="80" y="327" font-size="42" font-weight="600" letter-spacing="3" fill="#e4f2ff">香港银行开户咨询及现场协助</text>
-    <g id="topics" font-size="26" letter-spacing="1" fill="#d4edff" font-weight="500">
-      <g id="cards">
-        <g stroke="#69ccff" stroke-width="2.3" stroke-linecap="round" fill="none">
-          <rect x="81" y="390" width="30" height="22" rx="4"/>
-          <path d="M82 397h28m-24 9h7"/>
-        </g>
-        <text x="123" y="411">港卡</text>
-        <circle cx="190" cy="401" r="2.7" fill="#f3c57a"/>
-        <text x="204" y="411">澳门卡</text>
-        <circle cx="298" cy="401" r="2.7" fill="#f3c57a"/>
-        <text x="312" y="411">美卡</text>
-      </g>
-      <g id="services">
-        <g stroke="#69ccff" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" fill="none">
-          <path d="M394 413v-24m0 24h27m-20-6v-7m7 7v-12m7 12v-19"/>
-          <path d="M592 395h27l-7-7m7 19h-27l7 7"/>
-          <path d="M779 386l13 7.5v15L779 416l-13-7.5v-15ZM766 393.5l13 7.5 13-7.5M779 401v15"/>
-        </g>
-        <text x="432" y="411">港美股券商</text>
-        <text x="631" y="411">跨境支付</text>
-        <text x="802" y="411" font-family="Arial,sans-serif" font-weight="bold">Web3</text>
-      </g>
-    </g>
+    <text id="headline" x="73" y="238" font-size="98" font-weight="800" letter-spacing="3" fill="url(#foil)">港美股投资指南</text>
+    <text id="subtitle" x="80" y="316" font-size="37" font-weight="500" letter-spacing="3" fill="#e4f2ff">从境外银行卡到全球投资的实用手册</text>
+    <text id="topics" x="80" y="404" font-size="27" letter-spacing="1" fill="#c6e6ff" font-weight="500">港卡办理<tspan fill="#f3c57a">  ·  </tspan>跨境资金<tspan fill="#f3c57a">  ·  </tspan>港美股证券账户<tspan fill="#f3c57a">  ·  </tspan>web3<tspan fill="#f3c57a">  ·  </tspan>投资入门</text>
   </g>
 </svg>

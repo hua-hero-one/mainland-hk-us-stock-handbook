@@ -1,17 +1,19 @@
 <picture>
   <source media="(max-width: 640px)" srcset="assets/branding/banner-mobile.png">
-  <img src="assets/branding/banner.png" width="100%" alt="跨境通｜香港银行开户咨询及现场协助。港卡、澳门卡、美卡、港美股券商、跨境支付与 Web3。">
+  <img src="assets/branding/banner.png" width="100%" alt="港美股投资指南｜从境外银行卡到全球投资的实用手册。港卡办理 · 跨境资金 · 港美股证券账户 · web3 · 投资入门">
 </picture>
 
-# 跨境通｜香港银行卡开户攻略与港美股券商指南
+# 香港银行卡开户与港美股投资指南
 
-🇭🇰 [港卡](docs/banks/README.md)｜🇲🇴 [澳门卡](docs/banks/ant-macau.md)｜🇺🇸 [美卡](docs/banks/us-cards.md)<br>
-📈 [港美股券商](docs/brokers/README.md)｜[跨境支付](docs/funding/README.md#local)｜[Web3](docs/reference/web3.md)<br>
-🤝 **[香港银行开户咨询及现场协助](#bank-help)**
+从境外银行账户到全球投资，写给内地居民的跨境金融实用手册。涵盖港卡、澳门卡、美卡办理、港美股开户攻略、券商对比、跨境支付及 Web3 入门。
 
-内地居民第一次办港卡，先确认**能不能在内地申请、何时需要赴港**。已有银行卡，再核实资金用途和券商服务资格。
+[新手入门](docs/start/README.md) · [银行对比](docs/banks/README.md) · [券商资料](docs/brokers/institutions.md) · [问题速查](docs/help/README.md) · [完整目录](SUMMARY.md)
 
-[开户材料清单](docs/banks/documents.md) · [问题速查](docs/help/README.md) · [完整目录](SUMMARY.md)
+## 第一次来，需要先办港卡吗？
+
+如果只想通过[港股通](docs/start/stock-connect.md)买指定港股，或通过[境内 QDII 基金](docs/start/qdii.md)投资海外市场，通常不用另办境外银行卡。
+
+如果还需要在境外收付款，先确认**在哪里申请、是否需要到场激活**。已有银行卡，可以直接从[资金用途](docs/funding/README.md)读起，再核实[证券服务资格](docs/brokers/README.md)。
 
 ## ① 香港银行开户：汇丰、中银香港、恒生怎么选？
 
@@ -28,20 +30,6 @@
 **赴港开户准备**：[港卡办理材料清单](docs/banks/documents.md) · [住址证明怎么开](docs/banks/documents.md#address) · [出入境记录怎么下载](docs/banks/documents.md#entry)
 
 **开户后用卡**：[汇丰蓝狮子借记卡](docs/banks/blue-lion.md) · [汇立绑定微信和支付宝](docs/banks/welab.md#wallet)
-
-<a id="bank-help"></a>
-
-### 🤝 香港银行开户咨询及现场协助
-
-**出发前**，可以咨询银行选择、开户条件和材料准备。**需要香港现场协助**，请提前通过微信「跨境通」沟通到港日期、意向银行和办理地点，确认时间与服务安排。
-
-> 咨询示例：我打算下周五到香港，想办汇丰 One 或中银香港，手上有电子银行月结单。还要带哪些材料？当天能安排现场协助吗？
-
-<img src="assets/wechat-qr.jpg" width="180" alt="香港银行开户咨询及现场协助，微信跨境通二维码">
-
-[手机查看微信二维码](assets/wechat-qr.jpg) · 申请与身份验证由本人完成，审批由银行决定。请勿发送证件照片、卡号、密码或验证码。
-
-维护者从事港卡开户协助及港美股券商推广，可能从相关推广中获益。[查看推广与利益关系披露](DISCLOSURE.md)
 
 ### 澳门卡、美卡怎么选？
 
@@ -75,7 +63,7 @@
 
 | 我遇到的情况 | 先查这里 |
 | --- | --- |
-| 只想投资港美股，需要先办港卡吗？ | [港股通](docs/start/stock-connect.md)和[境内 QDII 基金](docs/start/qdii.md)通常都不需要。[比较渠道](docs/start/README.md) |
+| 不办港卡，怎么投资港股或海外市场？ | [比较港股通与 QDII 基金](docs/start/README.md) |
 | 汇丰香港可以在内地线上开户吗？ | [申请地点与到港激活](docs/banks/hsbc.md#location) |
 | 汇丰 One 每月收 100 港元管理费吗？ | [适用客户与豁免条件](docs/banks/hsbc.md#fee) |
 | 办港卡没有本人名下的水电账单怎么办？ | [住址证明替代材料](docs/banks/documents.md#address) |
@@ -88,12 +76,16 @@
 
 **[全部问题](docs/help/README.md)**　·　[图文攻略](docs/guides/README.md)　·　[术语中英对照](docs/reference/glossary.md)　·　[官方查询入口](docs/reference/README.md)
 
-## 联系与交流
+<a id="bank-help"></a>
 
-[微信咨询港卡办理](#bank-help) · [提交内容纠错](https://github.com/hua-hero-one/mainland-hk-us-stock-handbook/issues/new)（请附页面、日期和官方链接）
+## 交流与咨询
+
+办理香港银行卡、准备材料或使用境外银行账户时遇到问题，欢迎加微信 **跨境通** 咨询。
+
+<img src="assets/wechat-qr.jpg" width="160" alt="跨境通微信二维码">
 
 ## 免责声明
 
 本手册整理公开资料与操作经验，不构成投资、法律或税务建议。证券投资可能损失本金。办理前请查阅适用于你的最新规则及机构条款。
 
-[更新记录](CHANGELOG.md) · [推广与利益关系披露](DISCLOSURE.md) · [参与贡献](CONTRIBUTING.md) · [MIT License](LICENSE)
+[更新记录](CHANGELOG.md) · [推广与利益关系披露](DISCLOSURE.md) · [内容纠错](https://github.com/hua-hero-one/mainland-hk-us-stock-handbook/issues/new) · [参与贡献](CONTRIBUTING.md) · [MIT License](LICENSE)
