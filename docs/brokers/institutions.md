@@ -10,7 +10,9 @@
 - **美国**：[FINRA BrokerCheck](https://brokercheck.finra.org/) → 选 Firm，按名称或 CRD 编号查注册状态及披露记录。投资顾问另查 [IAPD](https://adviserinfo.sec.gov/)。[SIPC](https://www.sipc.org/) 的成员资格也不能保障市场亏损。
 - **中国内地**：[证监会](https://www.csrc.gov.cn/)查询机构名录和[跨境业务监管说明](https://www.csrc.gov.cn/csrc/c100028/c7634328/content.shtml)。确认机构在境内开展所涉业务的资格。
 
-## 旧攻略中的机构怎么查
+## 同名品牌下，应该查哪家公司？
+
+想确认新客户受理条件？看[大陆居民开户现状](README.md#comparison)。下表用于核对合同和结单。
 
 | 品牌或搜索词 | 容易查错的地方 |
 | --- | --- |
