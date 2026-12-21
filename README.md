@@ -5,9 +5,9 @@
 
 # 跨境金融入门指南
 
-**[完整目录](SUMMARY.md)** · [图文攻略](docs/guides/README.md) · [常见问题](docs/help/README.md) · [更新记录](CHANGELOG.md)
+一本写给大陆居民的跨境金融实用手册，涵盖境外银行卡办理、跨境资金管理、港美股开户攻略及 Web3 入门。
 
-> **不办港卡也能投资吗？** 通过[港股通](docs/start/stock-connect.md)买指定港股，或通过 [QDII 基金](docs/start/qdii.md)投资海外市场，通常不用办港卡。[两种方式怎么选？](docs/start/README.md)
+**[完整目录](SUMMARY.md)** · [图文攻略](docs/guides/README.md) · [常见问题](docs/help/README.md) · [更新记录](CHANGELOG.md)
 
 ## 01　🏦 境外银行卡办理
 
@@ -49,7 +49,9 @@
 
 办卡遇到问题？欢迎加微信 **跨境通** 咨询。
 
-<img src="assets/wechat-qr.jpg" width="160" alt="跨境通微信二维码">
+<p align="center">
+  <img src="assets/wechat-qr.jpg" width="160" alt="跨境通微信二维码">
+</p>
 
 本手册不构成投资、法律或税务建议。
 
