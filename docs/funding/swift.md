@@ -2,7 +2,7 @@
 
 [首页](../../README.md) › [资金用途](README.md) › 银行电汇
 
-SWIFT 是银行传递金融报文的网络。**先核实用途能办，再向收款人索取对应币种的官方收款指示。** 不能按旧截图把境外证券投资写成旅游或其他消费。
+SWIFT 是银行传递金融报文的网络。**先核实用途能办，再向收款人索取对应币种的官方收款指示。** 不能把境外证券投资写成旅游或其他消费。
 
 ## 以支付境外学费为例
 
@@ -22,9 +22,9 @@ SWIFT 是银行传递金融报文的网络。**先核实用途能办，再向收
 确认报价单位、汇出手续费、电报费、可能的中间行扣款及收款费。[换汇成本演算](README.md)可用来比较两家银行。
 
 <details>
-<summary>图示 · 兴业手机银行的结售汇和电汇入口（历史记录）</summary>
+<summary>图示 · 兴业手机银行的购汇与外汇汇款入口</summary>
 
-仅用于识别菜单。旧版寰宇人生卡的优惠、零费用截图及用途示例不是现行承诺。以[兴业银行](https://www.cib.com.cn/)当期价目表和实际业务为准。
+费用以[兴业银行](https://www.cib.com.cn/)当期价目表和交易确认页为准。
 
 ![结售汇菜单](../guides/assets/08-transfer-swift/08-transfer-swift-01.jpg)
 
@@ -34,9 +34,7 @@ SWIFT 是银行传递金融报文的网络。**先核实用途能办，再向收
 
 ![跨境汇款菜单](../guides/assets/08-transfer-swift/08-transfer-swift-04.jpg)
 
-![旧版费用确认页](../guides/assets/08-transfer-swift/08-transfer-swift-05.jpg)
-
-![电子回单示例](../guides/assets/08-transfer-swift/08-transfer-swift-06.jpg)
+![出国·外汇菜单中的外汇汇款入口](../guides/assets/08-transfer-swift/08-transfer-swift-05.jpg)
 
 </details>
 

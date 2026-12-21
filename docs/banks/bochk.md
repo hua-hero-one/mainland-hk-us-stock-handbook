@@ -19,7 +19,7 @@
 2. 从中银香港官方应用进入「开立账户」，选择对应证件和账户服务。查看收费表，区分储蓄、综合理财和投资服务。
 
 <details>
-<summary>图示 · 记录查询与开户入口（旧版）</summary>
+<summary>图示 · 查询出入境记录与进入开户页面</summary>
 
 ![出入境记录查询](../guides/assets/04-bank-bochk/04-bank-bochk-01.jpg)
 
@@ -27,7 +27,7 @@
 
 ![中银香港首页的开户入口](../guides/assets/04-bank-bochk/04-bank-bochk-03.jpg)
 
-![核对账户服务](../guides/assets/04-bank-bochk/04-bank-bochk-04.jpg)
+![选择证件类型](../guides/assets/04-bank-bochk/04-bank-bochk-04.jpg)
 
 </details>
 
@@ -35,7 +35,7 @@
 4. 保存申请编号，按结果通知设置网银。先查当前转账权限和限额；未能完成手机申请，可向分行查询现场办理要求。
 
 <details>
-<summary>图示 · 上传记录、验证身份及确认资料（旧版）</summary>
+<summary>图示 · 上传记录、验证身份及查看开户结果</summary>
 
 ![上传出入境记录](../guides/assets/04-bank-bochk/04-bank-bochk-05.jpg)
 
@@ -43,7 +43,7 @@
 
 ![人脸验证说明](../guides/assets/04-bank-bochk/04-bank-bochk-07.jpg)
 
-![确认个人资料](../guides/assets/04-bank-bochk/04-bank-bochk-08.jpg)
+![中银香港开户结果](../guides/assets/04-bank-bochk/04-bank-bochk-08.jpg)
 
 </details>
 

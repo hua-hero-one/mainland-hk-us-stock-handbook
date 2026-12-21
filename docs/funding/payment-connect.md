@@ -13,7 +13,7 @@
 
 只有香港银行卡，不等于具备上述北向汇款人资格。机构缴费、工资发放等另有试点范围。先查[金管局参与机构、服务时间与限额](https://www.hkma.gov.hk/gb_chi/smart-consumers/payment-connect/)（核对：2026-12-20）。
 
-## 南向示例：向在港家人支付生活费
+## 南向汇款：向在港家人支付生活费
 
 1. 确认双方银行支持该方向及实际用途。在手机银行中找「跨境支付通」，核对服务时间。
 2. 按收款人提供的账号或已登记的 FPS 标识填写。确认显示的收款人姓名和银行，若不一致先停止。
@@ -21,11 +21,9 @@
 4. 保存回单和编号。收款方查银行流水，避免只看短信判断是否到账。
 
 <details>
-<summary>图示 · 南向功能入口及交易状态（旧版，金额和用途仅为示例）</summary>
+<summary>图示 · 南向汇款入口与提交结果</summary>
 
 ![服务入口提示](../guides/assets/09-crossborder-payment/09-crossborder-payment-01.jpg)
-
-![核对金额与汇率](../guides/assets/09-crossborder-payment/09-crossborder-payment-02.jpg)
 
 ![提交结果](../guides/assets/09-crossborder-payment/09-crossborder-payment-03.jpg)
 

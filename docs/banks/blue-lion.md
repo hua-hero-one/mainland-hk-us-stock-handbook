@@ -11,7 +11,7 @@
 3. 提交后保存记录，查收卡通知。收卡后通过官方 App 或随卡指引启用，按要求设置密码、网上消费及提款限额。
 
 <details>
-<summary>图示 · 申请入口、选卡、地址及寄送（旧版）</summary>
+<summary>图示 · 申请入口、选卡、地址及寄送</summary>
 
 ![借记卡申请入口](../guides/assets/10-card-blue-lion/10-card-blue-lion-01.jpg)
 

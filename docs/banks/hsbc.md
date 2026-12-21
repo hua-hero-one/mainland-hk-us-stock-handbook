@@ -35,7 +35,7 @@
 2. **完成证件验证。** 按屏幕提示拍摄证件、读取芯片及自拍。香港现场申请按要求上传记录；内地提交按内地流程操作。
 
 <details>
-<summary>图示 · 选择开户身份、阅读须知与定位（旧版在港流程）</summary>
+<summary>图示 · 在港申请：选择开户身份、阅读须知与确认位置</summary>
 
 ![申请前的准备事项](../guides/assets/03-bank-hsbc/03-bank-hsbc-04.jpg)
 
@@ -53,19 +53,13 @@
 4. **检查后再提交。** 保存申请参考编号和提交日期。收到补件通知时，从官网的「申请追踪和文件上传指南」进入，不要通过聊天软件交证件。
 
 <details>
-<summary>图示 · 产品、个人资料与身份验证（旧版示例，勿照抄答案）</summary>
+<summary>图示 · 填写联系方式、居住资料与读取证件芯片</summary>
 
-![选择账户产品](../guides/assets/03-bank-hsbc/03-bank-hsbc-09.jpg)
+![填写邮箱和手机号，选择身份证明文件及国籍](../guides/assets/03-bank-hsbc/03-bank-hsbc-09.jpg)
 
 ![核对居住资料](../guides/assets/03-bank-hsbc/03-bank-hsbc-10.jpg)
 
-![确认税务居民信息](../guides/assets/03-bank-hsbc/03-bank-hsbc-11.jpg)
-
-![开户资料提示](../guides/assets/03-bank-hsbc/03-bank-hsbc-12.jpg)
-
-![身份验证前说明](../guides/assets/03-bank-hsbc/03-bank-hsbc-13.jpg)
-
-![手机读取证件芯片示意](../guides/assets/03-bank-hsbc/03-bank-hsbc-14.jpg)
+![手机读取证件芯片](../guides/assets/03-bank-hsbc/03-bank-hsbc-14.jpg)
 
 </details>
 
@@ -82,6 +76,6 @@
 
 </details>
 
-官方条件及费用核对：2026-12-20。图示为早期操作记录，以当前 App 为准。
+官方条件及费用核对：2026-12-20。
 
 下一步：[核对收付款与用途](../funding/README.md) · [申请蓝狮子借记卡](blue-lion.md) · [排查芯片读取失败](../help/network.md)

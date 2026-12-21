@@ -10,7 +10,7 @@
 2. 按手机提示使用本人有效证件，完成拍照、活体核验。若要求出入境记录，先确认文件签发日期和格式。
 
 <details>
-<summary>图示 · 开户入口和手机验证（旧版）</summary>
+<summary>图示 · 开户入口和手机验证</summary>
 
 ![众安开户和手机号验证](../guides/assets/06-bank-virtual-zabank/06-bank-virtual-zabank-01.jpg)
 
@@ -20,12 +20,12 @@
 4. 获批后检查账户币种、收款资料、提款或支付方式和实际收费。比较换汇价格时看同一时刻的最终到账额。
 
 <details>
-<summary>图示 · 个人资料与税务信息（旧版）</summary>
+<summary>图示 · 个人资料与税务信息</summary>
 
-![众安个人资料确认示例](../guides/assets/06-bank-virtual-zabank/06-bank-virtual-zabank-02.jpg)
+![众安个人资料确认](../guides/assets/06-bank-virtual-zabank/06-bank-virtual-zabank-02.jpg)
 
 </details>
 
-**推广披露**：旧图可能包含推荐信息，使用推荐码可能给推荐人带来奖励。没有证据表明它能影响审批。[查看关系与可选推荐码](../../DISCLOSURE.md)
+**推广披露**：使用推荐码可能给推荐人带来奖励。没有证据表明它能影响审批。[查看关系与可选推荐码](../../DISCLOSURE.md)
 
 下一步：[账户启用检查](README.md#ready) · [核对用途和限额](../funding/README.md)
