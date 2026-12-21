@@ -1,19 +1,12 @@
-<picture>
-  <source media="(max-width: 640px)" srcset="assets/branding/banner-mobile.png">
-  <img src="assets/branding/banner.png" width="100%" alt="跨境金融入门指南｜从境外银行卡到全球投资的实用手册。港卡办理 · 跨境资金 · 港美股证券账户 · 加密资产 · Web3">
-</picture>
+<img src="assets/branding/hk-us-stock-handbook.png" width="100%" alt="大陆居民开通港美股攻略手册｜境外银行卡办理 · 跨境资金 · 港美股券商开户 · 加密资产 Web3">
 
-<div align="center">
+# 跨境金融入门指南
 
-**[完整目录](SUMMARY.md)**　[图文攻略](docs/guides/README.md)　[常见问题](docs/help/README.md)　[更新](CHANGELOG.md)
+这本手册写给初次接触跨境金融的内地居民。办理第一张境外银行卡前，你可以先比较港卡、澳门卡和美卡的用途。如果计划赴港开户，手册按银行列出了哪些步骤能在内地完成、哪些必须到港办理，以及出发前要准备的材料。
 
-</div>
+如果你想投资港美股，先了解跨境资金的用途限制和券商开户条件，再跟着算例看看：同样一笔交易，为什么佣金率更低，最后反而付得更多？对加密资产感兴趣的读者，还可以单独阅读 Web3 入门，了解稳定币、数字钱包和授权风险。
 
-**第一次办境外银行卡，怎么选？** 这本《跨境金融入门指南》写给内地居民，帮你比较港卡、澳门卡和美卡的用途。出发前，先按银行核对所需材料，看看哪些步骤能在内地完成，哪些需要本人到场。
-
-**准备投资港美股？** 先了解资金用途限制和券商开户条件，再用一笔交易算算：为什么佣金率更低，实际付的费用反而更高？想了解稳定币和数字钱包，可以直接读 [Web3 入门](#web3)。
-
-<img src="assets/branding/reading-path.svg" width="100%" alt="新手阅读路线：01 境外银行卡 → 02 跨境资金 → 03 证券账户 → 04 投资交易">
+**[完整目录](SUMMARY.md)** · [图文攻略](docs/guides/README.md) · [常见问题](docs/help/README.md) · [更新记录](CHANGELOG.md)
 
 ## 🏦 01 ｜ 境外银行卡办理
 
