@@ -4,4 +4,4 @@
 
 <a id="promo-13-cloudss"></a>
 
-[推广关系披露](../DISCLOSURE.md) · [首页](../README.md)
+[首页](../README.md)

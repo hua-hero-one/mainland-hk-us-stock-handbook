@@ -4,4 +4,4 @@
 
 <a id="promo-01-chief"></a>
 
-[推广披露](../../DISCLOSURE.md) · [全部攻略](README.md)
+[全部攻略](README.md)

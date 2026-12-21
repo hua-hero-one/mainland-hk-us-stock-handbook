@@ -6,4 +6,4 @@
 
 <a id="promo-06-zabank"></a>
 
-[推广披露](../../DISCLOSURE.md) · [全部攻略](README.md)
+[全部攻略](README.md)

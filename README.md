@@ -57,4 +57,4 @@
 
 本手册不构成投资、法律或税务建议。
 
-[推广披露](DISCLOSURE.md) · [纠错](https://github.com/hua-hero-one/mainland-hk-us-stock-handbook/issues/new) · [参与贡献](CONTRIBUTING.md) · [MIT License](LICENSE)
+[纠错](https://github.com/hua-hero-one/mainland-hk-us-stock-handbook/issues/new) · [参与贡献](CONTRIBUTING.md) · [MIT License](LICENSE)

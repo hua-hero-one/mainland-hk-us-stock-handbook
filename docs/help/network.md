@@ -17,4 +17,4 @@
 
 报障时记录 App 版本、系统版本、日期、所在地区、失败步骤和错误码。只通过官方客服发送必要且已遮挡敏感信息的截图。
 
-[官方查询入口](../reference/README.md) · [账户被锁或要求补件](README.md#restricted) · [历史工具推广披露](../../DISCLOSURE.md)
+[官方查询入口](../reference/README.md) · [账户被锁或要求补件](README.md#restricted)

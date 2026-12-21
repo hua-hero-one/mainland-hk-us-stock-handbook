@@ -15,4 +15,4 @@
 
 **查券商资料？** [大陆居民开户现状](../brokers/README.md) · [机构与牌照](../brokers/institutions.md) · [佣金与平台费](../trading/fees.md#compare) · [存量账户处理](../management/README.md)
 
-[遇到问题](../help/README.md) · [官方资料](../reference/README.md) · [推广披露](../../DISCLOSURE.md)
+[遇到问题](../help/README.md) · [官方资料](../reference/README.md)

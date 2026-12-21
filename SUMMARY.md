@@ -44,4 +44,4 @@
 ### 资料与维护
 
 - [官方资料与联系方式](docs/reference/README.md) · [术语表](docs/reference/glossary.md)
-- [版本记录](CHANGELOG.md) · [推广披露](DISCLOSURE.md) · [贡献指南](CONTRIBUTING.md) · [许可](LICENSE)
+- [版本记录](CHANGELOG.md) · [贡献指南](CONTRIBUTING.md) · [许可](LICENSE)

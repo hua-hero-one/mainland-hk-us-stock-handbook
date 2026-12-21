@@ -30,4 +30,4 @@
 
 遇到催促转款、要求向个人账户交验资款或保证通过的情况，先[核实是否诈骗](../help/security.md)。
 
-[算一笔交易费用](../trading/fees.md) · [存量账户处理](../management/README.md) · [旧推广位说明](../../DISCLOSURE.md)
+[算一笔交易费用](../trading/fees.md) · [存量账户处理](../management/README.md)

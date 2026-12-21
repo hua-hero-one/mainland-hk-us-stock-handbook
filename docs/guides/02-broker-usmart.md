@@ -4,4 +4,4 @@
 
 <a id="promo-02-usmart"></a>
 
-[推广披露](../../DISCLOSURE.md) · [全部攻略](README.md)
+[全部攻略](README.md)
