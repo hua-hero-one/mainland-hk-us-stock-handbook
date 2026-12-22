@@ -51,7 +51,7 @@
 
 ## 📈 03 ｜ 港美股券商开户
 
-以下按内地居民申请新账户的情况整理。「未要求」指公开流程未要求本人到港，能否在内地提交还需核对各家券商的证件及居住地要求。
+以下是内地居民还能开通的港美股券商列表：
 
 | 券商名称 | 券商特色 | 是否需到港开户 | 券商资料 |
 | --- | --- | :---: | :---: |
@@ -61,6 +61,8 @@
 | **腾达证券** | 港美股免佣 · 不用梯子/翻墙直接在内地开通 | 不用 | [开户攻略](docs/brokers/gigamoney.md) · [免佣活动](docs/brokers/gigamoney.md#promo)<br>[港元与美元入金](docs/brokers/gigamoney.md#deposit) |
 | **必贝（BBAE）证券** | 美国券商 · 美股转户 | 未要求 | [开户攻略](docs/brokers/bbae.md) · [开户奖励](docs/brokers/bbae.md#promo)<br>[入金与转户](docs/brokers/bbae.md#deposit) |
 | **BIT 证券** | 港股打新 · 稳定币入金无需港卡 | 未要求 | [开户攻略](docs/brokers/bit.md) · [开户奖励](docs/brokers/bit.md#promo)<br>[电汇入金](docs/brokers/bit.md#wire) · [稳定币入金](docs/brokers/bit.md#deposit) |
+
+> **提示：** 如果页面要求上传「海外证明文件」，请先查看可接受的文件类型。仅在券商明确接受时上传身份证或港澳通行证；如需境外居住或工作证明，请按要求另行提供。
 
 **[佣金对比](docs/trading/fees.md#compare)** · [港股](docs/trading/fees.md#hk-order) · [美股](docs/trading/fees.md#us-order) · [美股期权](docs/trading/fees.md#options) · [融资利率](docs/trading/fees.md#margin)
 
