@@ -49,7 +49,7 @@
 | 券商名称 | 券商资料 |
 | --- | :---: |
 | 致富证券 | [开户攻略](docs/brokers/chief.md) · [港股费用算例](docs/trading/fees.md#compare) |
-| 复星国际证券 | [受理情况](docs/brokers/README.md#comparison) |
+| 复星国际证券 | [开户攻略](docs/brokers/fosun.md) · [免佣活动](docs/brokers/fosun.md#promo) |
 | 盈立证券 | [开户条件](docs/brokers/README.md#comparison) |
 | 腾达证券 | 待补充 |
 | 必贝（BBAE）证券 | 待补充 |
