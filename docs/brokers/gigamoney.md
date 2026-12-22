@@ -1,19 +1,23 @@
-# 腾达证券 GigaMoney 开户攻略
+# 腾达证券 GigaMoney 开户攻略：eDDA、FPS 与美元入金
 
 [首页](../../README.md) › [港美股券商开户](README.md) › 腾达证券
 
-腾达证券有限公司（GigaMoney Ltd.）提供港股、美股交易服务，香港证监会中央编号为 `AAB856`。**开户时验证的内地银行卡只用于核实身份。** 已经获批的读者，可以直接查看用本人香港银行账户存入港元或美元的步骤。
+腾达证券有限公司（GigaMoney Ltd.，香港证监会中央编号 `AAB856`）提供港股、美股交易服务。**内地银行卡用于开户核身，本文的入金流程使用本人香港银行账户。**
 
-[准备材料](#prepare) · [开户图解](#steps) · [开户奖励](#promo) · [入金指南](#deposit) · [常见问题](#faq)
+[开户条件](#eligibility) · [准备材料](#prepare) · [开户图解](#steps) · [开户奖励](#promo) · [入金指南](#deposit) · [常见问题](#faq)
 
-## 🏢 01 ｜ 开户条件与费用
+<a id="eligibility"></a>
 
-| 项目 | 办理前先确认 |
+## 🏢 01 ｜ 开户条件速查
+
+| 项目 | 办理要点 |
 | --- | --- |
 | 内地居民证件 | 官方列明内地身份证或有效期内的内地临时身份证，以及本人内地银行卡。 |
 | 申请地点 | 证件清单未说明能否在内地直接提交。申请前向腾达确认常住地、提交地点及补件要求。 |
-| 开户费用 | 官方开户须知列明免费开户。海报中的 1 万港元是免佣活动门槛。 |
+| 开户费用 | 免费。累计净入资 10,000 港元是[12 月免佣活动](#promo)的门槛。 |
 | 账户类型 | 现金账户用自有资金交易；融资账户可申请融资额度，使用前先查利率和保证金要求。 |
+| 入金方式 | 港元可选 [eDDA](#edda) 或 [FPS](#fps)，美元用[网银转账](#usd)。 |
+| 交易软件 | [GigaMoney 官方下载](https://gigamoney.com/zh-HK/download) |
 
 [官方开户须知](https://gigamoney.com/zh-HK/support/2ycydb5/lr33n0) · [交易收费表](https://gigamoney.com/zh-HK/pricing) · [核对券商牌照](institutions.md)
 
@@ -94,9 +98,10 @@
 
 <a id="promo"></a>
 
-## 🎁 04 ｜ 开户相关活动
+## 🎁 04 ｜ 开户奖励与专属渠道
 
-> [腾达证券奖励开户链接](https://gigamoney.app.wbrks.com/session/login?app_id=winner&org_id=1&account_channel=hk_winner&channel=kol&invite-code=XDHEZTDE) · 专属邀请码 **`XDHEZTDE`**
+> **专属开户链接：** [注册腾达证券](https://gigamoney.app.wbrks.com/session/login?app_id=winner&org_id=1&account_channel=hk_winner&channel=kol&invite-code=XDHEZTDE)<br>
+> **邀请码：** `XDHEZTDE`
 
 2026 年 12 月 1 日至 31 日，符合条件的客户累计净入资达 **10,000 港元**可享港美股终生免佣。股票卡另有资产留存要求，货币基金加息需申购指定基金。详见[腾达 12 月开户活动条款](https://gigamoney.com/zh-HK/support/28nggs8/chtz7s)。
 
@@ -106,12 +111,13 @@
 
 ## 🏦 05 ｜ 开户成功后如何入金
 
-在 [GigaMoney 官方下载页](https://gigamoney.com/zh-HK/download)选择 App Store、Google Play、安卓安装包或 Mac、Windows 客户端。用开户时的手机号登录，确认账户已启用，先核对[资金来源和用途](../funding/README.md#securities)。
+用开户手机号登录，确认账户已启用，再核对[资金来源和用途](../funding/README.md#securities)。按币种和你希望从哪个 App 发起操作选择：
 
-| 想存入的币种 | 选择方式 |
-| --- | --- |
-| 港元 | 在腾达 App 授权扣款用 [eDDA](#edda)；从众安银行主动转账用 [FPS 转数快](#fps)。 |
-| 美元 | 查看[香港银行网银转账](#usd)，按美元收款指示汇款。 |
+| 方式 | 从哪里发起 | 容易漏掉的步骤 |
+| --- | --- | --- |
+| 港元 [eDDA](#edda) | 腾达 App | 授权后还要输入金额并确认扣款 |
+| 港元 [FPS](#fps) | 众安银行 App | 转账后回腾达通知收款 |
+| [美元网银](#usd) | 香港银行美元账户 | 使用美元收款资料，汇出后上传回单 |
 
 <a id="edda"></a>
 

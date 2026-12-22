@@ -1,18 +1,22 @@
-# 盈立证券 uSMART 开户攻略
+# 盈立证券 uSMART 赴港开户攻略：材料与身份核实
 
 [首页](../../README.md) › [港美股券商开户](README.md) › 盈立证券
 
-盈立证券有限公司（香港证监会中央编号 `BJA907`）可通过一次申请开通港股和美股账户。**内地用户须本人到香港提交开户申请。** 出发前先选好身份核实方式：如果打算去门店核实，记得带上香港银行卡和近期月结单。
+**内地用户须本人到香港提交开户申请。** 盈立证券有限公司（香港证监会中央编号 `BJA907`）支持一次申请开通港股和美股账户。出发前先选好[身份核实方式](#verify)，再准备对应材料。
 
-[准备材料](#prepare) · [开户图解](#steps) · [身份核实](#verify) · [开户奖励](#promo) · [审核进度](#ready) · [常见问题](#faq)
+[开户条件](#eligibility) · [准备材料](#prepare) · [开户图解](#steps) · [身份核实](#verify) · [开户奖励](#promo) · [审核结果](#ready) · [常见问题](#faq)
 
-## 🏢 01 ｜ 开户条件与费用
+<a id="eligibility"></a>
 
-| 项目 | 办理前先确认 |
+## 🏢 01 ｜ 开户条件速查
+
+| 项目 | 办理要点 |
 | --- | --- |
 | 申请地点 | 按[盈立香港开户须知](https://www.usmart.hk/zh-hk/help-centre/32/detail/10126)，没有其他国家或地区居住证件的内地居民，身处内地时无法通过香港 App 提交新申请。 |
-| 办理方式 | 抵港后可通过 uSMART App 提交申请，也可到盈立门店办理。内地居民需签署《内地投资者合规声明》。 |
-| 开户费用 | 免费开户。选择银行转账核实身份时，另有[最低转账金额](#verify)。 |
+| 办理方式 | 抵港后通过 [uSMART 香港版 App](https://www.usmart.hk/zh-hk/download) 或门店申请。内地居民需签署《内地投资者合规声明》。 |
+| 门店核身 | 备好开户证件原件、香港银行卡及近 3 个月内的香港银行月结单。 |
+| 开户费用 | 免费。仅选择转账核身时，需从本人香港银行账户转入至少 **10,000 港元或 1,500 美元**。 |
+| 审核时间 | 官网预计 3–5 个交易日。 |
 | 交易费用 | 按市场和账户收费计划分别查看佣金、平台费及其他费用。[官方收费表](https://www.usmart.hk/zh-hk/charges) · [港美股费用算例](../trading/fees.md#compare) |
 
 <a id="prepare"></a>
@@ -112,9 +116,10 @@
 
 <a id="promo"></a>
 
-## 🎁 04 ｜ 开户相关活动
+## 🎁 04 ｜ 开户奖励与专属渠道
 
-> [盈立证券专属渠道开户](https://hk.usmarttrade.com/marketing/mgm-poster/mgm-lottery17.html?langType=1&ICode=vv44x&inviteName=&id=20240612002&bizId=20240612002&shareId=promotion&register-ct=m&register-cid=hk-2022-aug&avatar=#/) 或下载 App 填写邀请码 **`vv44x`**。
+> **专属开户链接：** [注册盈立证券](https://hk.usmarttrade.com/marketing/mgm-poster/mgm-lottery17.html?langType=1&ICode=vv44x&inviteName=&id=20240612002&bizId=20240612002&shareId=promotion&register-ct=m&register-cid=hk-2022-aug&avatar=#/)<br>
+> **邀请码：** `vv44x`
 
 海报中的 40 港元现金券要求通过「智方便」注册并首次存入 10,000 港元；额外 0.5 股 DRAM.US 仅限香港地区新客户。赴港提交申请不代表符合该地区奖励资格，办理前请核对活动页的有效期和适用条件。
 
@@ -147,9 +152,9 @@
 </details>
 
 <details>
-<summary>港股和美股需要分别申请吗？</summary>
+<summary>刚开好香港银行卡，还没有月结单，能去门店核身吗？</summary>
 
-按盈立香港开户须知，一次申请获批后可同时开通港股和美股现金账户或保证金账户。期权等其他产品另查交易权限。
+官方门店核实清单列有近 3 个月内的香港银行月结单。出发前向门店确认能否接受开户证明等替代文件；如不接受，再核对申请页是否提供[转账核身或第三方见证](#verify)。
 
 </details>
 

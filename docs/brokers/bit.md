@@ -2,27 +2,34 @@
 
 [首页](../../README.md) › [港美股券商开户](README.md) › BIT App
 
-第一次使用 BIT App，先注册账号，再单独申请美股证券账户。已经开户的读者，可以根据资金所在位置选择入金方式：从本人银行账户汇款看[银行电汇](#wire)，从 BIT 主账户转入 USDT 或 USDC 看[稳定币划转](#deposit)。
+**完成 BIT 身份认证后，还要单独申请美股账户。** 已经开户的读者可直接[对比两种入金方式](#funding)。
 
-[开户条件](#eligibility) · [注册与下载](#register) · [开户认证](#steps) · [开户奖励](#promo) · [银行电汇](#wire) · [稳定币入金](#deposit) · [常见问题](#faq)
+[开户条件](#eligibility) · [准备材料](#prepare) · [开户图解](#steps) · [开户奖励](#promo) · [银行电汇](#wire) · [稳定币入金](#deposit) · [常见问题](#faq)
 
 <a id="eligibility"></a>
 
-## 🏢 01 ｜ 开户条件与材料
+## 🏢 01 ｜ 开户条件速查
 
-BIT 的[美股开户指南](https://www.bit.com/zh/helpcenter/articles/15859700)列出了所需文件，但未明确仅持内地证件、常住内地的新客户是否可以办理。出发或转入资金前，先向 BIT 确认本人居住地、当前所在地和证件是否符合美股服务及稳定币入金要求。[平台条款](https://www.bit.com/zh/terms-conditions)另有地区限制。
-
-| 项目 | 准备内容 |
+| 项目 | 办理要点 |
 | --- | --- |
+| 申请地区 | [美股开户指南](https://www.bit.com/zh/helpcenter/articles/15859700)未明确仅持内地证件、常住内地的新客户是否可办理。先按[地区限制](https://www.bit.com/zh/terms-conditions)分别确认美股开户与稳定币入金资格。 |
 | 身份证明 | 有效护照或平台接受的国民身份证。 |
-| 住宅地址证明 | 最近 **6 个月内**的公用事业账单或银行对账单，核对本人姓名、现住址和日期。 |
-| 税务资料 | 税务居民地、对应的税务识别号（TIN）及适用的税务表格。 |
-| 财务及投资资料 | 职业、财富来源、本次资金来源、预计交易规模和实际投资经验。 |
-| 费用 | 官方指南列明开户本身免费。入金时另看兑换报价、处理费及预计到账金额。 |
+| 地址证明 | 最近 **6 个月内**的公用事业账单或银行对账单。 |
+| 开户费用 | 免费。银行电汇费、稳定币兑换报价和快速处理费另计。 |
+| 入金方式 | [本人银行电汇](#wire) · [BIT 主账户 USDT / USDC 划转](#deposit) |
+| 交易软件 | [BIT App 官方下载](https://www.bit.com/zh/download) |
+
+<a id="prepare"></a>
+
+## 📋 02 ｜ 开户前准备
+
+- [ ] 核对证件有效期，检查账单是否清晰显示本人姓名、现住址和日期。
+- [ ] 准备税务居民地、对应的税务识别号（TIN）及适用的税务表格。
+- [ ] 整理职业、财富来源、本次资金来源、预计交易规模和实际投资经验。
 
 <a id="register"></a>
 
-## 📲 02 ｜ 注册与下载 BIT App
+### 注册与下载 BIT App
 
 1. 打开 [BIT 专属渠道开户链接](https://invest.matrixport.com/newRegister/cn?invite_code=2UVF4G)，用本人常用邮箱或手机号注册。若通过 App 注册，在邀请码栏填写 **`2UVF4G`**。
 2. 打开 [BIT 官方下载页](https://www.bit.com/zh/download)，按手机系统和所在地区选择可用版本。登录时使用刚才注册的账号。
@@ -30,7 +37,7 @@ BIT 的[美股开户指南](https://www.bit.com/zh/helpcenter/articles/15859700)
 
 <a id="steps"></a>
 
-## 📱 03 ｜ 美股开户认证图解
+## 📱 03 ｜ 美股开户流程图解
 
 ### 第一步：进入个人开户页面
 
@@ -100,9 +107,10 @@ BIT 的[美股开户指南](https://www.bit.com/zh/helpcenter/articles/15859700)
 
 <a id="promo"></a>
 
-## 🎁 04 ｜ 开户相关活动
+## 🎁 04 ｜ 开户奖励与专属渠道
 
-> [BIT 专属渠道开户](https://invest.matrixport.com/newRegister/cn?invite_code=2UVF4G) · 邀请码 **`2UVF4G`**
+> **专属开户链接：** [注册 BIT 证券](https://invest.matrixport.com/newRegister/cn?invite_code=2UVF4G)<br>
+> **邀请码：** `2UVF4G`
 
 ### 双旦新人礼
 
@@ -120,11 +128,20 @@ BIT 的[美股开户指南](https://www.bit.com/zh/helpcenter/articles/15859700)
 
 <img src="../guides/assets/bit/wire-rebate.jpg" width="480" alt="BIT 首次电汇手续费补贴档位、申请材料及发放规则">
 
+<a id="funding"></a>
+
+## 🏦 05 ｜ 美股入金指南
+
+| 资金位置 | 操作入口 | 提交后查什么 |
+| --- | --- | --- |
+| 本人银行账户 | [银行电汇](#wire) | 银行汇出后，回 BIT 上传回单并提交入金通知 |
+| BIT 主账户的 USDT 或 USDC | [稳定币划转](#deposit) | 查看划转记录及证券账户美元可用余额 |
+
 <a id="wire"></a>
 
-## 🏦 05 ｜ 美股银行电汇入金图解
+### 方式一：银行电汇入金
 
-### 第一步：打开电汇页面
+#### 第一步：打开电汇页面
 
 进入「美股 → 资产」。首次入金点击「银行转账入金」；已有入金记录则点击「资金划转 → 银行电汇入金」。
 
@@ -135,7 +152,7 @@ BIT 的[美股开户指南](https://www.bit.com/zh/helpcenter/articles/15859700)
 
 </details>
 
-### 第二步：在本人银行 App 发起汇款
+#### 第二步：在本人银行 App 发起汇款
 
 从 **BIT 当次入金页**复制收款人、收款银行、账号或 IBAN、SWIFT 代码及地址，核对币种和中间行要求。汇款附言按页面指示填写，通常包含 `FIS`、本人证券账户编号和姓名。不要照抄截图中的示例资料。
 
@@ -148,7 +165,7 @@ BIT 的[美股开户指南](https://www.bit.com/zh/helpcenter/articles/15859700)
 
 </details>
 
-### 第三步：回到 BIT 选择汇款账户
+#### 第三步：回到 BIT 选择汇款账户
 
 银行汇款成功后，返回电汇页面点击「我已转账」。如果还未绑定汇款账户，先点「添加银行卡」，按提示填写本次汇款的银行账户资料。
 
@@ -159,7 +176,7 @@ BIT 的[美股开户指南](https://www.bit.com/zh/helpcenter/articles/15859700)
 
 </details>
 
-### 第四步：上传回单并提交入金通知
+#### 第四步：上传回单并提交入金通知
 
 点击「通知平台，加快入账」，选择汇款账户，上传回单并填写汇款金额。**多笔汇款要逐笔提交通知。** 图示预计到账时间为 2–5 个交易日，实际以银行处理进度为准。超时未到账时，可凭回单和参考编号联系 BIT 客服查询。
 
@@ -174,11 +191,11 @@ BIT 的[美股开户指南](https://www.bit.com/zh/helpcenter/articles/15859700)
 
 <a id="deposit"></a>
 
-## 💵 06 ｜ 美股稳定币入金图解
+### 方式二：USDT / USDC 稳定币入金
 
 以下步骤根据 BIT 官方[《美股－稳定币入金指南》](https://www.bit.com/zh/helpcenter/articles/13972370?from=search)整理。操作方向是 **BIT 主账户的 USDT / USDC → 证券账户的美元余额**。这是 App 内部划转，不需要向外部钱包地址发币。
 
-### 第一步：找到入金入口
+#### 第一步：找到入金入口
 
 在 App 底部点击「美股」，进入「资产」。首次入金选「稳定币入金」；已有入金记录的用户选「资金划转」。
 
@@ -193,7 +210,7 @@ BIT 的[美股开户指南](https://www.bit.com/zh/helpcenter/articles/15859700)
 
 </details>
 
-### 第二步：核对转账方向和币种
+#### 第二步：核对转账方向和币种
 
 点「证券账户转账」，确认 **From 为 BIT 主账户，To 为证券账户**。在「转出」栏选择 USDT 或 USDC，输入金额。查看当前可用余额、最低数量和下方折算的美元金额。
 
@@ -204,7 +221,7 @@ BIT 的[美股开户指南](https://www.bit.com/zh/helpcenter/articles/15859700)
 
 </details>
 
-### 第三步：比较到账方式并确认
+#### 第三步：比较到账方式并确认
 
 | 方式 | 确认前看什么 |
 | --- | --- |
@@ -220,7 +237,7 @@ BIT 的[美股开户指南](https://www.bit.com/zh/helpcenter/articles/15859700)
 
 </details>
 
-### 第四步：查看划转记录和可用余额
+#### 第四步：查看划转记录和可用余额
 
 点击右上角「划转记录」，核对订单状态、转出币种、金额和时间。完成后返回「美股 → 资产」，查看美元可用余额。订单仍在处理中时，先查询原订单，避免重复提交。
 
@@ -228,7 +245,7 @@ BIT 的[美股开户指南](https://www.bit.com/zh/helpcenter/articles/15859700)
 
 <a id="faq"></a>
 
-## ❓ 07 ｜ 常见问题
+## ❓ 06 ｜ 常见问题
 
 <details>
 <summary>BIT 身份认证已通过，为什么还显示「开通美股账户」？</summary>
