@@ -23,7 +23,27 @@
 
 </details>
 
-4. 获批后，在卡片管理中确认可用卡、网上交易开关和消费限额。储蓄账户、借记卡、投资权限分别管理。
+4. 提交前复核邮箱、税务资料和地址。若同时申请投资账户，另行核对投资经验和财务资料。
+
+<details>
+<summary>图示 · 邀请码填写与个人资料复核</summary>
+
+图中邀请码和奖励来自当时的活动，是否仍适用请在 App 内查看活动细则。
+
+![汇立邀请码填写入口和活动条款](../guides/assets/07-bank-virtual-welab/07-bank-virtual-welab-05.jpg)
+
+![汇立开户资料复核页面](../guides/assets/07-bank-virtual-welab/07-bank-virtual-welab-06.jpg)
+
+</details>
+
+<details>
+<summary>图示 · 核对投资账户信息（仅限申请投资账户时）</summary>
+
+![汇立投资账户资料确认页面](../guides/assets/07-bank-virtual-welab/07-bank-virtual-welab-07.jpg)
+
+</details>
+
+5. 获批后，在卡片管理中确认可用卡、网上交易开关和消费限额。储蓄账户、借记卡、投资权限分别管理。
 
 <a id="wallet"></a>
 

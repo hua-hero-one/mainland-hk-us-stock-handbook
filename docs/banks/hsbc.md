@@ -63,6 +63,26 @@
 
 </details>
 
+<details>
+<summary>图示 · 确认账户主要资金来源</summary>
+
+请根据本人实际情况回答工资是否为主要资金来源，图中勾选项不是统一答案。
+
+![汇丰询问雇主支薪是否为主要资金来源](../guides/assets/03-bank-hsbc/03-bank-hsbc-11.jpg)
+
+</details>
+
+<details>
+<summary>图示 · 开户成功页面与短信通知</summary>
+
+图中显示的是一次申请的结果。审批时间和提款功能启用时间以你收到的银行通知为准。
+
+![汇丰 One 开户成功及手机银行注册入口](../guides/assets/03-bank-hsbc/03-bank-hsbc-12.jpg)
+
+![汇丰开户成功短信及提款功能启用提示](../guides/assets/03-bank-hsbc/03-bank-hsbc-13.jpg)
+
+</details>
+
 <a id="activate"></a>
 
 ## 激活后先查什么？
