@@ -1,10 +1,10 @@
-# BIT 证券开户攻略与美股稳定币入金指南
+# BIT 证券开户攻略与美股入金指南：银行电汇、稳定币划转
 
 [首页](../../README.md) › [港美股券商开户](README.md) › BIT App
 
-第一次使用 BIT App，先注册登录账号，再单独申请美股证券账户。**已经开通美股账户、BIT 主账户里有 USDT 或 USDC？** 直接看[稳定币入金图解](#deposit)，了解如何划转到证券账户并查看美元余额。
+第一次使用 BIT App，先注册账号，再单独申请美股证券账户。已经开户的读者，可以根据资金所在位置选择入金方式：从本人银行账户汇款看[银行电汇](#wire)，从 BIT 主账户转入 USDT 或 USDC 看[稳定币划转](#deposit)。
 
-[开户条件](#eligibility) · [注册与下载](#register) · [开户认证](#steps) · [稳定币入金](#deposit) · [常见问题](#faq)
+[开户条件](#eligibility) · [注册与下载](#register) · [开户认证](#steps) · [开户奖励](#promo) · [银行电汇](#wire) · [稳定币入金](#deposit) · [常见问题](#faq)
 
 <a id="eligibility"></a>
 
@@ -24,7 +24,7 @@ BIT 的[美股开户指南](https://www.bit.com/zh/helpcenter/articles/15859700)
 
 ## 📲 02 ｜ 注册与下载 BIT App
 
-1. 在 [BIT 官网](https://www.bit.com/zh/)或 App 用本人常用邮箱或手机号注册，输入验证码，设置登录密码并阅读条款。有邀请链接可从链接进入，或在注册页填写邀请码。
+1. 打开 [BIT 专属渠道开户链接](https://invest.matrixport.com/newRegister/cn?invite_code=2UVF4G)，用本人常用邮箱或手机号注册。若通过 App 注册，在邀请码栏填写 **`2UVF4G`**。
 2. 打开 [BIT 官方下载页](https://www.bit.com/zh/download)，按手机系统和所在地区选择可用版本。登录时使用刚才注册的账号。
 3. 已经完成 BIT 身份认证（KYC）的用户，如果美股开户页提供资料同步选项，可授权导入，再核对地址、职业和税务资料是否仍然准确。
 
@@ -98,9 +98,83 @@ BIT 的[美股开户指南](https://www.bit.com/zh/helpcenter/articles/15859700)
 
 提交后回到「美股 → 资产」查看审核进度和补件要求。确认**美股账户已开通**后，再查看可用入金方式。
 
+<a id="promo"></a>
+
+## 🎁 04 ｜ 开户相关活动
+
+> [BIT 专属渠道开户](https://invest.matrixport.com/newRegister/cn?invite_code=2UVF4G) · 邀请码 **`2UVF4G`**
+
+### 双旦新人礼
+
+活动时间：**2026 年 12 月 1 日至 2027 年 1 月 3 日 23:59（北京时间）**。海报中的最高 320 美元包含平台费抵扣卡和股票现金卡。开户礼无需入金；入金礼从首次入金起算，14 天内累计净入金达到 1,500 美元起，需留存 30 天。
+
+<img src="../guides/assets/bit/welcome-20270103.jpg" width="480" alt="BIT 双旦新人礼：开户、净入金和交易三项奖励及领取条件">
+
+<a id="rebate"></a>
+
+### 首次电汇手续费补贴
+
+首次电汇入金达到 **1,600 / 10,100 美元**（或等值港币），分别最多补贴 **20 / 50 美元**。按实际手续费和最高适用档位发放股票现金卡，每人限一次。汇款前先确认活动仍有效。
+
+完成至少一笔正常港股或美股交易后，向邀请人提交 BIT UID、银行转账及手续费凭证截图申请补贴。**在 App 提交入金通知后，仍需单独申请补贴。**
+
+<img src="../guides/assets/bit/wire-rebate.jpg" width="480" alt="BIT 首次电汇手续费补贴档位、申请材料及发放规则">
+
+<a id="wire"></a>
+
+## 🏦 05 ｜ 美股银行电汇入金图解
+
+### 第一步：打开电汇页面
+
+进入「美股 → 资产」。首次入金点击「银行转账入金」；已有入金记录则点击「资金划转 → 银行电汇入金」。
+
+<details>
+<summary>图示 · 从美股资产页进入银行电汇（1 张）</summary>
+
+![从资金划转菜单选择银行电汇入金](../guides/assets/bit/wire-1.jpg)
+
+</details>
+
+### 第二步：在本人银行 App 发起汇款
+
+从 **BIT 当次入金页**复制收款人、收款银行、账号或 IBAN、SWIFT 代码及地址，核对币种和中间行要求。汇款附言按页面指示填写，通常包含 `FIS`、本人证券账户编号和姓名。不要照抄截图中的示例资料。
+
+使用本人同名银行账户汇款，保存显示金额、币种、时间和参考编号的回单。申请[首次电汇补贴](#rebate)还需保留手续费凭证。
+
+<details>
+<summary>图示 · 收款资料与汇款附言位置（1 张）</summary>
+
+![电汇页面的收款银行资料及附言格式示例](../guides/assets/bit/wire-2.jpg)
+
+</details>
+
+### 第三步：回到 BIT 选择汇款账户
+
+银行汇款成功后，返回电汇页面点击「我已转账」。如果还未绑定汇款账户，先点「添加银行卡」，按提示填写本次汇款的银行账户资料。
+
+<details>
+<summary>图示 · 我已转账与添加银行卡（1 张）</summary>
+
+![银行汇款完成后返回 BIT 绑定汇款账户](../guides/assets/bit/wire-3.jpg)
+
+</details>
+
+### 第四步：上传回单并提交入金通知
+
+点击「通知平台，加快入账」，选择汇款账户，上传回单并填写汇款金额。**多笔汇款要逐笔提交通知。** 图示预计到账时间为 2–5 个交易日，实际以银行处理进度为准。超时未到账时，可凭回单和参考编号联系 BIT 客服查询。
+
+<details>
+<summary>图示 · 填写金额、上传凭证和提交入金通知（1 张）</summary>
+
+![电汇入金申请表、凭证要求及到账时间](../guides/assets/bit/wire-4.jpg)
+
+</details>
+
+[BIT 官方银行电汇入金指南](https://www.bit.com/zh/helpcenter/articles/13972419) · [资金来源与用途](../funding/README.md#securities)
+
 <a id="deposit"></a>
 
-## 💵 04 ｜ 美股稳定币入金图解
+## 💵 06 ｜ 美股稳定币入金图解
 
 以下步骤根据 BIT 官方[《美股－稳定币入金指南》](https://www.bit.com/zh/helpcenter/articles/13972370?from=search)整理。操作方向是 **BIT 主账户的 USDT / USDC → 证券账户的美元余额**。这是 App 内部划转，不需要向外部钱包地址发币。
 
@@ -154,7 +228,7 @@ BIT 的[美股开户指南](https://www.bit.com/zh/helpcenter/articles/15859700)
 
 <a id="faq"></a>
 
-## ❓ 05 ｜ 常见问题
+## ❓ 07 ｜ 常见问题
 
 <details>
 <summary>BIT 身份认证已通过，为什么还显示「开通美股账户」？</summary>
@@ -179,6 +253,6 @@ BIT 的[美股开户指南](https://www.bit.com/zh/helpcenter/articles/15859700)
 
 ---
 
-更新日期：2026 年 12 月 22 日　·　开户截图：《BIT 证券开户教程》　·　入金截图：[BIT 官方帮助中心](https://www.bit.com/zh/helpcenter/articles/13972370?from=search)
+更新日期：2026 年 12 月 22 日　·　开户截图：《BIT 证券开户教程》　·　稳定币入金截图：[BIT 官方帮助中心](https://www.bit.com/zh/helpcenter/articles/13972370?from=search)
 
 [券商对比](README.md#comparison) · [美股交易时间](../trading/README.md#us) · [返回首页](../../README.md)
