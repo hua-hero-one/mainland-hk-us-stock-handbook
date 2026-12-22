@@ -58,8 +58,6 @@
 <details>
 <summary>图示 · 可选推荐码、投资账户选择与审核进度</summary>
 
-截图中关于推荐码能加快审核的说法未经银行确认，实际审批时间以银行通知为准。
-
 ![推荐码输入框及跳过按钮](../guides/assets/ping-an/11.jpg)
 
 ![选择是否同步申请投资账户](../guides/assets/ping-an/12.jpg)
