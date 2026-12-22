@@ -62,7 +62,7 @@
 | **必贝（BBAE）证券** | 美国券商 · 美股转户 | 未要求 | [开户攻略](docs/brokers/bbae.md) · [开户奖励](docs/brokers/bbae.md#promo)<br>[入金与转户](docs/brokers/bbae.md#deposit) |
 | **BIT 证券** | 港股打新 · 稳定币入金无需港卡 | 未要求 | [开户攻略](docs/brokers/bit.md) · [开户奖励](docs/brokers/bit.md#promo)<br>[电汇入金](docs/brokers/bit.md#wire) · [稳定币入金](docs/brokers/bit.md#deposit) |
 
-[佣金对比](docs/trading/fees.md#compare)
+**[佣金对比](docs/trading/fees.md#compare)** · [港股](docs/trading/fees.md#hk-order) · [美股](docs/trading/fees.md#us-order) · [美股期权](docs/trading/fees.md#options) · [融资利率](docs/trading/fees.md#margin)
 
 ## 📊 04 ｜ 港美股投资入门
 
