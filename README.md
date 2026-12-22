@@ -46,14 +46,14 @@
 
 以下按内地居民申请新账户的情况整理。「未要求」指公开流程未要求本人到港，能否在内地提交还需核对[证件及居住地要求](docs/brokers/README.md#comparison)。
 
-| 券商名称 | 是否需到港开户 | 券商资料 |
-| --- | :---: | :---: |
-| **致富证券**<br>港股打新 · 月供股票 | 需向券商确认 | [开户攻略](docs/brokers/chief.md) · [开户奖励](docs/brokers/chief.md#promo)<br>[港股费用算例](docs/trading/fees.md#compare) |
-| **复星国际证券**<br>港美股交易 · 现金管理 | CA 见证未要求<br>需境外证明 | [开户攻略](docs/brokers/fosun.md) · [免佣活动](docs/brokers/fosun.md#promo) |
-| **盈立证券**<br>美股碎股 · 定期投资 | **需要本人到港** | [开户攻略](docs/brokers/usmart.md) · [开户奖励](docs/brokers/usmart.md#promo)<br>[赴港身份核实](docs/brokers/usmart.md#verify) |
-| **腾达证券**<br>美股夜盘 · 港股暗盘 | 需向券商确认 | [开户攻略](docs/brokers/gigamoney.md) · [免佣活动](docs/brokers/gigamoney.md#promo)<br>[港元与美元入金](docs/brokers/gigamoney.md#deposit) |
-| **必贝（BBAE）证券**<br>美国券商 · 美股转户 | 未要求 | [开户攻略](docs/brokers/bbae.md) · [开户奖励](docs/brokers/bbae.md#promo)<br>[入金与转户](docs/brokers/bbae.md#deposit) |
-| **BIT 证券**<br>港美股交易 · 港股打新<br>稳定币入金无需港卡 | 未要求 | [开户攻略](docs/brokers/bit.md) · [开户奖励](docs/brokers/bit.md#promo)<br>[电汇入金](docs/brokers/bit.md#wire) · [稳定币入金](docs/brokers/bit.md#deposit) |
+| 券商名称 | 券商特色 | 是否需到港开户 | 券商资料 |
+| --- | --- | :---: | :---: |
+| **致富证券** | 港股打新 · 月供股票 | 需向券商确认 | [开户攻略](docs/brokers/chief.md) · [开户奖励](docs/brokers/chief.md#promo)<br>[港股费用算例](docs/trading/fees.md#compare) |
+| **复星国际证券** | 港美股交易 · 现金管理 | CA 见证未要求<br>需境外证明 | [开户攻略](docs/brokers/fosun.md) · [免佣活动](docs/brokers/fosun.md#promo) |
+| **盈立证券** | 美股碎股 · 定期投资 | **需要本人到港** | [开户攻略](docs/brokers/usmart.md) · [开户奖励](docs/brokers/usmart.md#promo)<br>[赴港身份核实](docs/brokers/usmart.md#verify) |
+| **腾达证券** | 美股夜盘 · 港股暗盘 | 需向券商确认 | [开户攻略](docs/brokers/gigamoney.md) · [免佣活动](docs/brokers/gigamoney.md#promo)<br>[港元与美元入金](docs/brokers/gigamoney.md#deposit) |
+| **必贝（BBAE）证券** | 美国券商 · 美股转户 | 未要求 | [开户攻略](docs/brokers/bbae.md) · [开户奖励](docs/brokers/bbae.md#promo)<br>[入金与转户](docs/brokers/bbae.md#deposit) |
+| **BIT 证券** | 港美股交易 · 港股打新<br>稳定币入金无需港卡 | 未要求 | [开户攻略](docs/brokers/bit.md) · [开户奖励](docs/brokers/bit.md#promo)<br>[电汇入金](docs/brokers/bit.md#wire) · [稳定币入金](docs/brokers/bit.md#deposit) |
 
 [开户材料](docs/brokers/README.md#documents) · [牌照查询](docs/brokers/institutions.md) · [佣金对比](docs/trading/fees.md#compare)
 
