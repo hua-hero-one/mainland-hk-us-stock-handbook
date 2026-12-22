@@ -68,6 +68,4 @@
 
 </details>
 
-图文来源：[赴港开平安数字银行全流程实测（知乎）↗](https://zhuanlan.zhihu.com/p/2117374669577786173)
-
 下一步：[账户启用检查](README.md#ready) · [核对资金用途与转账限制](../funding/README.md)
