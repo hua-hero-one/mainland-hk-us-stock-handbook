@@ -34,6 +34,8 @@
 
 [住址证明](docs/banks/documents.md#address) · [出入境记录](docs/banks/documents.md#entry) · [开户后自检](docs/banks/README.md#ready)
 
+延伸阅读：[银行开户攻略（知乎）↗](https://zhuanlan.zhihu.com/p/2117374669577786173)
+
 ## 💸 02 ｜ 跨境资金与支付
 
 > [有了港卡，就能给券商入金吗？](docs/funding/README.md#securities)
