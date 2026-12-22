@@ -51,7 +51,7 @@
 | 致富证券 | [开户攻略](docs/brokers/chief.md) · [港股费用算例](docs/trading/fees.md#compare) |
 | 复星国际证券 | [开户攻略](docs/brokers/fosun.md) · [免佣活动](docs/brokers/fosun.md#promo) |
 | 盈立证券 | [开户条件](docs/brokers/README.md#comparison) |
-| 腾达证券 | 待补充 |
+| 腾达证券 | [开户攻略](docs/brokers/gigamoney.md) · [开户奖励](docs/brokers/gigamoney.md#promo) |
 | 必贝（BBAE）证券 | 待补充 |
 | BIT证券 | 待补充 |
 

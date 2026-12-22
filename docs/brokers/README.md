@@ -15,6 +15,7 @@
 | 盈立证券 uSMART 香港 | [开户须知](https://www.usmart.hk/zh-hk/help-centre/32/detail/10126)明确大陆用户须亲赴香港提交申请。没有其他国家或地区居住证件、身处内地时，不能通过香港 App 提交新申请。 |
 | [致富证券 Chief](chief.md) | 非香港居民开户指南列有「中国内地身份证」选项。仅持内地证件的申请人，先向券商确认常住地及提交地点要求。[开户问答](https://www.chiefgroup.com.hk/hk/cs/accountopen) |
 | [复星国际证券](fosun.md) | 图示 CA 见证开户要求港澳或其他境外身份证件，并需准备近 3 个月的境外工作或生活证明。仅有内地身份证和银行卡不满足这条路径的要求。 |
+| [腾达证券 GigaMoney](gigamoney.md) | [开户须知](https://gigamoney.com/zh-HK/support/2ycydb5/lr33n0)列有内地居民身份证及本人内地银行卡，银行卡用于身份校验。申请地点和补件要求需另行确认。 |
 | 富途香港、老虎、长桥香港 | [青岛证监局案例](https://www.csrc.gov.cn/qingdao/c105644/c7672300/content.shtml)列明所涉主体在境内未经核准经营证券业务。不能据此类平台的境外牌照认定其可在内地开户。 |
 | 盈透证券 IBKR | [服务地区列表](https://www.interactivebrokers.com/en/accounts/open-account-country-list.php)列有中国，单凭该列表无法判断所需居留证明或在内地可用的服务。 |
 | 嘉信理财、第一证券 Firstrade | 本次未核实仅持内地证件、常住内地的个人新户受理条件。 |
