@@ -21,12 +21,7 @@
 
 2,000 港元是四类礼券的面值总和，并非开户后直接到账的现金。活动资格、各券使用条件及有效期以众安银行活动条款和卡券详情为准。
 
-<details>
-<summary>查看迎新奖励活动截图</summary>
-
 <img src="../guides/assets/06-bank-virtual-zabank/welcome-rewards-20270113.png" width="480" alt="众安银行迎新活动：截至 2027 年 1 月 13 日，四类礼券总面值 2,000 港元">
-
-</details>
 
 ## 在港申请参考
 
