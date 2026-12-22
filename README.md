@@ -16,7 +16,12 @@
 
 **希望这本手册，能够成为你从办理第一张境外银行卡，到了解全球金融市场的一份实用指南。**
 
-**[完整目录](SUMMARY.md)** · [图文攻略](docs/guides/README.md) · [常见问题](docs/help/README.md) · [更新记录](CHANGELOG.md)
+<p align="center">
+  <strong><a href="SUMMARY.md">完整目录</a></strong> ·
+  <a href="docs/guides/README.md">图文攻略</a> ·
+  <a href="docs/help/README.md">常见问题</a> ·
+  <a href="CHANGELOG.md">更新记录</a>
+</p>
 
 ## 🏦 01 ｜ 境外银行卡办理
 
