@@ -80,6 +80,15 @@
 - **基础知识**　[加密资产](docs/reference/web3.md) · [稳定币与钱包](docs/reference/web3.md#stablecoins)
 - **钱包安全**　[签名与授权](docs/reference/web3.md#permissions) · [助记词保护](docs/reference/web3.md#safety)
 
+## 🧰 06 ｜ 实用工具
+
+### 🌐 网络工具（科学上网）
+
+| 工具名称 | 注册地址 |
+| --- | :---: |
+| CLink | [点击注册](https://clink.waimaojiayou.us/auth/register?code=3836bb0305) |
+| CloudSS | [点击注册](https://buy.cloudss.org/aff.php?aff=10343) |
+
 ---
 
 <a id="bank-help"></a>
