@@ -44,16 +44,16 @@
 
 ## 📈 03 ｜ 港美股券商开户
 
-列入下表代表券商接受内地居民开户。
+以下六家券商的证件、居住地及申请地点要求各不相同。先按需求选券商，再查看[开户条件对比](docs/brokers/README.md#comparison)。
 
 | 券商名称 | 券商资料 |
 | --- | :---: |
-| 致富证券 | [开户攻略](docs/brokers/chief.md) · [港股费用算例](docs/trading/fees.md#compare) |
-| 复星国际证券 | [开户攻略](docs/brokers/fosun.md) · [免佣活动](docs/brokers/fosun.md#promo) |
-| 盈立证券 | [开户攻略](docs/brokers/usmart.md) · [开户奖励](docs/brokers/usmart.md#promo) |
-| 腾达证券 | [开户攻略](docs/brokers/gigamoney.md) · [开户奖励](docs/brokers/gigamoney.md#promo) |
-| 必贝（BBAE）证券 | [开户攻略](docs/brokers/bbae.md) · [开户奖励](docs/brokers/bbae.md#promo) · [入金与转户](docs/brokers/bbae.md#deposit) |
-| BIT证券 | [开户攻略](docs/brokers/bit.md) · [开户奖励](docs/brokers/bit.md#promo) · [电汇入金](docs/brokers/bit.md#wire) · [稳定币入金](docs/brokers/bit.md#deposit) |
+| **致富证券**<br>港股打新 · 月供股票 | [开户攻略](docs/brokers/chief.md) · [开户奖励](docs/brokers/chief.md#promo)<br>[港股费用算例](docs/trading/fees.md#compare) |
+| **复星国际证券**<br>港美股交易 · 现金管理 | [开户攻略](docs/brokers/fosun.md) · [免佣活动](docs/brokers/fosun.md#promo) |
+| **盈立证券**<br>美股碎股 · 定期投资 | [开户攻略](docs/brokers/usmart.md) · [开户奖励](docs/brokers/usmart.md#promo)<br>[赴港身份核实](docs/brokers/usmart.md#verify) |
+| **腾达证券**<br>美股夜盘 · 港股暗盘 | [开户攻略](docs/brokers/gigamoney.md) · [免佣活动](docs/brokers/gigamoney.md#promo)<br>[港元与美元入金](docs/brokers/gigamoney.md#deposit) |
+| **必贝（BBAE）证券**<br>美国券商 · 美股转户 | [开户攻略](docs/brokers/bbae.md) · [开户奖励](docs/brokers/bbae.md#promo)<br>[入金与转户](docs/brokers/bbae.md#deposit) |
+| **BIT 证券**<br>美股交易 · 稳定币划转 | [开户攻略](docs/brokers/bit.md) · [开户奖励](docs/brokers/bit.md#promo)<br>[电汇入金](docs/brokers/bit.md#wire) · [稳定币入金](docs/brokers/bit.md#deposit) |
 
 [开户材料](docs/brokers/README.md#documents) · [牌照查询](docs/brokers/institutions.md) · [佣金对比](docs/trading/fees.md#compare)
 
