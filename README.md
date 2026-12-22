@@ -53,7 +53,7 @@
 | 盈立证券 | [开户攻略](docs/brokers/usmart.md) · [开户奖励](docs/brokers/usmart.md#promo) |
 | 腾达证券 | [开户攻略](docs/brokers/gigamoney.md) · [开户奖励](docs/brokers/gigamoney.md#promo) |
 | 必贝（BBAE）证券 | 待补充 |
-| BIT证券 | 待补充 |
+| BIT证券 | [开户攻略](docs/brokers/bit.md) · [稳定币入金](docs/brokers/bit.md#deposit) |
 
 [开户材料](docs/brokers/README.md#documents) · [牌照查询](docs/brokers/institutions.md) · [佣金对比](docs/trading/fees.md#compare)
 
