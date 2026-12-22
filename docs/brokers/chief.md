@@ -1,4 +1,4 @@
-# 致富证券 Chief Securities 开户攻略：eDDA 与网银入金验证
+# 致富证券 Chief 开户攻略
 
 [首页](../../README.md) › [港美股券商开户](README.md) › 致富证券
 

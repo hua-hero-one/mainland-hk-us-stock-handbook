@@ -1,4 +1,4 @@
-# 腾达证券 GigaMoney 开户攻略：eDDA、FPS 与美元入金
+# 腾达证券 GigaMoney 开户攻略
 
 [首页](../../README.md) › [港美股券商开户](README.md) › 腾达证券
 
