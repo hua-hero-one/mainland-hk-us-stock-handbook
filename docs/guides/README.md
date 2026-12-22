@@ -17,6 +17,6 @@
 
 **券商入金**：[致富入金验证](../brokers/chief.md#deposit) · [腾达港元及美元入金](../brokers/gigamoney.md#deposit) · [必贝入金与转户](../brokers/bbae.md#deposit) · [BIT 银行电汇](../brokers/bit.md#wire) · [BIT 稳定币入金](../brokers/bit.md#deposit)
 
-**查券商资料？** [大陆居民开户现状](../brokers/README.md) · [机构与牌照](../brokers/institutions.md) · [佣金与平台费](../trading/fees.md#compare) · [存量账户处理](../management/README.md)
+**查券商资料？** [券商列表](../../README.md#brokers) · [机构与牌照](../brokers/institutions.md) · [佣金与平台费](../trading/fees.md#compare) · [存量账户处理](../management/README.md)
 
 [遇到问题](../help/README.md) · [官方资料](../reference/README.md)

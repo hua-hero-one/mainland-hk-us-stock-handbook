@@ -12,4 +12,4 @@
 <a id="route-b-hk-broker"></a>
 <a id="route-c-offshore-broker"></a>
 
-境外服务：[银行账户](banks/README.md) → [资金用途](funding/README.md) → [证券服务资格](brokers/README.md)
+境外服务：[银行账户](banks/README.md) → [资金用途](funding/README.md) → [券商开户](../README.md#brokers)

@@ -24,8 +24,7 @@
 - **BIT 美股入金**：[银行电汇](docs/brokers/bit.md#wire) · [电汇补贴](docs/brokers/bit.md#rebate) · [USDT / USDC 划转](docs/brokers/bit.md#deposit) · [到账问题](docs/brokers/bit.md#faq)
 - **腾达入金**：[港元 eDDA](docs/brokers/gigamoney.md#edda) · [众安 FPS](docs/brokers/gigamoney.md#fps) · [美元网银转账](docs/brokers/gigamoney.md#usd)
 - **致富入金验证**：[eDDA 即时存款](docs/brokers/chief.md#edda) · [网上银行转账](docs/brokers/chief.md#transfer)
-- **新户资格**：[大陆居民目前还能开哪些券商？](docs/brokers/README.md) · [申请条件与材料](docs/brokers/README.md#documents)
-- **券商对比**：[各家受理情况](docs/brokers/README.md#comparison) · [签约公司与牌照](docs/brokers/institutions.md) · [佣金与平台费算例](docs/trading/fees.md#compare)
+- **券商对比**：[券商特色与到港要求](README.md#brokers) · [签约公司与牌照](docs/brokers/institutions.md) · [佣金与平台费算例](docs/trading/fees.md#compare)
 
 ## 04　📊 港美股交易入门
 

@@ -47,9 +47,11 @@
 - **跨境汇款**　[跨境支付通](docs/funding/payment-connect.md) · [SWIFT 电汇](docs/funding/swift.md)
 - **转账查询**　[方式与费用](docs/funding/README.md#local) · [汇款未到账](docs/help/README.md#transfer)
 
+<a id="brokers"></a>
+
 ## 📈 03 ｜ 港美股券商开户
 
-以下按内地居民申请新账户的情况整理。「未要求」指公开流程未要求本人到港，能否在内地提交还需核对[证件及居住地要求](docs/brokers/README.md#comparison)。
+以下按内地居民申请新账户的情况整理。「未要求」指公开流程未要求本人到港，能否在内地提交还需核对各家券商的证件及居住地要求。
 
 | 券商名称 | 券商特色 | 是否需到港开户 | 券商资料 |
 | --- | --- | :---: | :---: |
@@ -60,7 +62,7 @@
 | **必贝（BBAE）证券** | 美国券商 · 美股转户 | 未要求 | [开户攻略](docs/brokers/bbae.md) · [开户奖励](docs/brokers/bbae.md#promo)<br>[入金与转户](docs/brokers/bbae.md#deposit) |
 | **BIT 证券** | 港股打新 · 稳定币入金无需港卡 | 未要求 | [开户攻略](docs/brokers/bit.md) · [开户奖励](docs/brokers/bit.md#promo)<br>[电汇入金](docs/brokers/bit.md#wire) · [稳定币入金](docs/brokers/bit.md#deposit) |
 
-[开户材料](docs/brokers/README.md#documents) · [佣金对比](docs/trading/fees.md#compare)
+[佣金对比](docs/trading/fees.md#compare)
 
 ## 📊 04 ｜ 港美股投资入门
 

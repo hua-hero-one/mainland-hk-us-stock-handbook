@@ -1,6 +1,6 @@
 # 必贝证券 BBAE 开户攻略
 
-[首页](../../README.md) › [港美股券商开户](README.md) › 必贝证券
+[首页](../../README.md) › [港美股券商开户](../../README.md#brokers) › 必贝证券
 
 ## 券商简介
 
@@ -218,4 +218,4 @@ ACH 看的是银行账户是否接入美国 ACH 网络。普通香港银行美�
 
 更新日期：2026 年 12 月 22 日　·　开户图源：[BBAE 官方帮助中心](https://www.bbae.com/zh-cn/帮助/账户申请/)　·　入金图源：《开户及入金支持》
 
-[券商对比](README.md#comparison) · [资金来源与用途](../funding/README.md#securities) · [返回首页](../../README.md)
+[券商对比](../../README.md#brokers) · [资金来源与用途](../funding/README.md#securities) · [返回首页](../../README.md)

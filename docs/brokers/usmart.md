@@ -1,6 +1,6 @@
 # 盈立证券 uSMART 开户攻略
 
-[首页](../../README.md) › [港美股券商开户](README.md) › 盈立证券
+[首页](../../README.md) › [港美股券商开户](../../README.md#brokers) › 盈立证券
 
 ## 券商简介
 
@@ -175,4 +175,4 @@
 
 更新日期：2026 年 12 月 22 日　·　[盈立香港帮助中心](https://www.usmart.hk/zh-hk/help-centre/faq)
 
-[券商对比](README.md#comparison) · [交易费用](../trading/fees.md) · [返回首页](../../README.md)
+[券商对比](../../README.md#brokers) · [交易费用](../trading/fees.md) · [返回首页](../../README.md)

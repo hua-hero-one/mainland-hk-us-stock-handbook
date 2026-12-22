@@ -5,7 +5,7 @@
 ## 2026-12-21 · 精简首页与目录
 
 - 按办卡、资金、券商、交易整理阅读顺序，加密资产与 Web3 独立阅读。具体材料和常见问题移至专题页。
-- 第三部分新增[大陆居民开户现状](docs/brokers/README.md)，区分申请地点、受理条件和交易权限；用相同订单[比较佣金与平台费](docs/trading/fees.md#compare)。
+- 第三部分新增大陆居民开户现状，区分申请地点、受理条件和交易权限；用相同订单[比较佣金与平台费](docs/trading/fees.md#compare)。
 - 补充证件有效期对比、入金与出金条件、卖出限价示例及稳定币脱锚示例。
 
 ## 2026-12-20 · 第二版
@@ -20,7 +20,7 @@
 
 | 原目录 | 新位置 |
 | --- | --- |
-| 总览、港股和美股开户 | [渠道选择](docs/start/README.md) · [证券服务](docs/brokers/README.md) · [交易规则](docs/trading/README.md) |
+| 总览、港股和美股开户 | [渠道选择](docs/start/README.md) · [券商列表](README.md#brokers) · [交易规则](docs/trading/README.md) |
 | 行前准备、银行与用卡攻略 | [银行对比和图文资料](docs/banks/README.md) |
 | 入金与出金、电汇、跨境支付通 | [用途与汇款](docs/funding/README.md) · [提款与退出](docs/management/README.md) |
 | 券商对比、机构攻略、费用 | [机构核查](docs/brokers/institutions.md) · [费用](docs/trading/fees.md) |

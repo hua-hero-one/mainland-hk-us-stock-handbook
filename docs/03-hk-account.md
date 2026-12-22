@@ -5,7 +5,7 @@
 <a id="hk-3-permissions"></a>
 <a id="hk-4-vs-connect"></a>
 
-**[港股通资格和权限 →](start/stock-connect.md)** · [境外证券服务资格](brokers/README.md)
+**[港股通资格和权限 →](start/stock-connect.md)** · [券商开户](../README.md#brokers)
 
 <a id="hk-5-maintenance"></a>
 

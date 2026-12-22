@@ -1,6 +1,6 @@
 # 致富证券 Chief 开户攻略
 
-[首页](../../README.md) › [港美股券商开户](README.md) › 致富证券
+[首页](../../README.md) › [港美股券商开户](../../README.md#brokers) › 致富证券
 
 ## 券商简介
 
@@ -246,4 +246,4 @@
 
 更新日期：2026 年 12 月 22 日　·　图文依据：致富证券《非香港居民开户流程》　·　[官方开户问答](https://www.chiefgroup.com.hk/hk/cs/accountopen)
 
-[券商对比](README.md#comparison) · [交易费用](../trading/fees.md#compare) · [返回首页](../../README.md)
+[券商对比](../../README.md#brokers) · [交易费用](../trading/fees.md#compare) · [返回首页](../../README.md)

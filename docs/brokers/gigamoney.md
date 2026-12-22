@@ -1,6 +1,6 @@
 # 腾达证券 GigaMoney 开户攻略
 
-[首页](../../README.md) › [港美股券商开户](README.md) › 腾达证券
+[首页](../../README.md) › [港美股券商开户](../../README.md#brokers) › 腾达证券
 
 ## 券商简介
 
@@ -225,4 +225,4 @@
 
 更新日期：2026 年 12 月 22 日　·　[GigaMoney 官方网站](https://gigamoney.com/zh-HK/)
 
-[券商对比](README.md#comparison) · [交易费用](../trading/fees.md) · [返回首页](../../README.md)
+[券商对比](../../README.md#brokers) · [交易费用](../trading/fees.md) · [返回首页](../../README.md)

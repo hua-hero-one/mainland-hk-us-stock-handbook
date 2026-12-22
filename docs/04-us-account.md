@@ -3,7 +3,7 @@
 <a id="us-1-routes"></a>
 <a id="us-3-flow"></a>
 
-**[投资渠道选择 →](start/README.md)** · [证券服务资格](brokers/README.md) · [美股交易时间](trading/README.md#us)
+**[投资渠道选择 →](start/README.md)** · [券商开户](../README.md#brokers) · [美股交易时间](trading/README.md#us)
 
 <a id="us-2-w8ben"></a>
 <a id="us-4-withholding"></a>

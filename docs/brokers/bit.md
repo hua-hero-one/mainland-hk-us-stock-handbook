@@ -1,6 +1,6 @@
 # BIT 证券开户攻略
 
-[首页](../../README.md) › [港美股券商开户](README.md) › BIT App
+[首页](../../README.md) › [港美股券商开户](../../README.md#brokers) › BIT App
 
 ## 券商简介
 
@@ -305,4 +305,4 @@ BIT 已公开港股新股认购流程。美股方面，已确认支持上市股�
 
 更新日期：2026 年 12 月 22 日　·　开户截图：《BIT 证券开户教程》　·　稳定币入金截图：[BIT 官方帮助中心](https://www.bit.com/zh/helpcenter/articles/13972370?from=search)
 
-[券商对比](README.md#comparison) · [美股交易时间](../trading/README.md#us) · [返回首页](../../README.md)
+[券商对比](../../README.md#brokers) · [美股交易时间](../trading/README.md#us) · [返回首页](../../README.md)

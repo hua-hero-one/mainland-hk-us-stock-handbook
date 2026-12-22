@@ -1,6 +1,6 @@
 # 复星国际证券 Fosun 开户攻略
 
-[首页](../../README.md) › [港美股券商开户](README.md) › 复星国际证券
+[首页](../../README.md) › [港美股券商开户](../../README.md#brokers) › 复星国际证券
 
 ## 券商简介
 
@@ -204,4 +204,4 @@
 
 更新日期：2026 年 12 月 22 日　·　图文依据：星财富开户流程图及新客福利海报
 
-[券商对比](README.md#comparison) · [交易费用](../trading/fees.md) · [返回首页](../../README.md)
+[券商对比](../../README.md#brokers) · [交易费用](../trading/fees.md) · [返回首页](../../README.md)
