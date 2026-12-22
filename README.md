@@ -55,7 +55,7 @@
 | --- | --- | :---: | :---: |
 | **致富证券** | 美股免佣 | 不用，但需要梯子/翻墙 | [开户攻略](docs/brokers/chief.md) · [开户奖励](docs/brokers/chief.md#promo)<br>[港股费用算例](docs/trading/fees.md#compare) |
 | **复星国际证券** | 港美股免佣 | 不用，但需要梯子/翻墙 | [开户攻略](docs/brokers/fosun.md) · [免佣活动](docs/brokers/fosun.md#promo) |
-| **盈立证券** | 定投0费率 | **需要本人到港** | [开户攻略](docs/brokers/usmart.md) · [开户奖励](docs/brokers/usmart.md#promo)<br>[赴港身份核实](docs/brokers/usmart.md#verify) |
+| **盈立证券** | 定投0费率 | 不用，但需要梯子/翻墙 | [开户攻略](docs/brokers/usmart.md) · [开户奖励](docs/brokers/usmart.md#promo)<br>[赴港身份核实](docs/brokers/usmart.md#verify) |
 | **腾达证券** | 港美股免佣 · 不用梯子/翻墙直接在内地开通 | 不用 | [开户攻略](docs/brokers/gigamoney.md) · [免佣活动](docs/brokers/gigamoney.md#promo)<br>[港元与美元入金](docs/brokers/gigamoney.md#deposit) |
 | **必贝（BBAE）证券** | 美国券商 · 美股转户 | 未要求 | [开户攻略](docs/brokers/bbae.md) · [开户奖励](docs/brokers/bbae.md#promo)<br>[入金与转户](docs/brokers/bbae.md#deposit) |
 | **BIT 证券** | 港股打新 · 稳定币入金无需港卡 | 未要求 | [开户攻略](docs/brokers/bit.md) · [开户奖励](docs/brokers/bit.md#promo)<br>[电汇入金](docs/brokers/bit.md#wire) · [稳定币入金](docs/brokers/bit.md#deposit) |
