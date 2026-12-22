@@ -13,7 +13,7 @@
 | 券商 | 对仅持内地证件的新客户，公开资料能确认什么？ |
 | --- | --- |
 | 盈立证券 uSMART 香港 | [开户须知](https://www.usmart.hk/zh-hk/help-centre/32/detail/10126)明确大陆用户须亲赴香港提交申请。没有其他国家或地区居住证件、身处内地时，不能通过香港 App 提交新申请。 |
-| 致富证券 Chief | [开户问答](https://www.chiefgroup.com.hk/hk/cs/accountopen)列有非香港居民的材料清单，未明确仅持内地证件者当前能否获受理。 |
+| [致富证券 Chief](chief.md) | 非香港居民开户指南列有「中国内地身份证」选项。仅持内地证件的申请人，先向券商确认常住地及提交地点要求。[开户问答](https://www.chiefgroup.com.hk/hk/cs/accountopen) |
 | 复星国际证券 | [业务介绍](https://www.fosunwealth.com/zhCn/global)列有港股和美股交易，未明确这类新客户的受理条件。 |
 | 富途香港、老虎、长桥香港 | [青岛证监局案例](https://www.csrc.gov.cn/qingdao/c105644/c7672300/content.shtml)列明所涉主体在境内未经核准经营证券业务。不能据此类平台的境外牌照认定其可在内地开户。 |
 | 盈透证券 IBKR | [服务地区列表](https://www.interactivebrokers.com/en/accounts/open-account-country-list.php)列有中国，单凭该列表无法判断所需居留证明或在内地可用的服务。 |

@@ -18,6 +18,7 @@
 
 ## 03　📈 港美股券商开户
 
+- **开户图解**：[致富证券](docs/brokers/chief.md) · [eDDA 即时存款](docs/brokers/chief.md#edda) · [网上银行转账](docs/brokers/chief.md#transfer)
 - **新户资格**：[大陆居民目前还能开哪些券商？](docs/brokers/README.md) · [申请条件与材料](docs/brokers/README.md#documents)
 - **券商对比**：[各家受理情况](docs/brokers/README.md#comparison) · [签约公司与牌照](docs/brokers/institutions.md) · [佣金与平台费算例](docs/trading/fees.md#compare)
 

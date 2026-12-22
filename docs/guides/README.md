@@ -13,6 +13,8 @@
 
 **已经有卡？** 先查[资金用途](../funding/README.md)，再按实际业务看 [SWIFT 电汇](../funding/swift.md) 或 [跨境支付通](../funding/payment-connect.md)。
 
+**券商开户图解**：[致富证券开户攻略](../brokers/chief.md) · [入金验证方式](../brokers/chief.md#deposit)
+
 **查券商资料？** [大陆居民开户现状](../brokers/README.md) · [机构与牌照](../brokers/institutions.md) · [佣金与平台费](../trading/fees.md#compare) · [存量账户处理](../management/README.md)
 
 [遇到问题](../help/README.md) · [官方资料](../reference/README.md)
