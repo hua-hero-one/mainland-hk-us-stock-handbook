@@ -17,7 +17,7 @@
 | [复星国际证券](fosun.md) | 图示 CA 见证开户要求港澳或其他境外身份证件，并需准备近 3 个月的境外工作或生活证明。仅有内地身份证和银行卡不满足这条路径的要求。 |
 | [腾达证券 GigaMoney](gigamoney.md) | [开户须知](https://gigamoney.com/zh-HK/support/2ycydb5/lr33n0)列有内地居民身份证及本人内地银行卡，银行卡用于身份校验。申请地点和补件要求需另行确认。 |
 | [必贝证券 BBAE](bbae.md) | [官方开户图解](https://www.bbae.com/zh-cn/帮助/账户申请/)以持有效中国居民身份证的人士为例，国籍和居住地分开填写。常住内地的申请人需另行确认所在地是否可办理。 |
-| [BIT 证券](bit.md) | [美股开户指南](https://www.bit.com/zh/helpcenter/articles/15859700)列有身份证明和住宅地址证明，未明确仅持内地证件、常住内地的新客户是否可申请。美股开户和稳定币入金须分别确认地区资格。 |
+| [BIT 证券](bit.md) | 符合条件的用户可用稳定币入金参与[港股打新](bit.md#ipo)，无需香港银行卡。[美股开户指南](https://www.bit.com/zh/helpcenter/articles/15859700)未明确仅持内地证件、常住内地的新客户是否可申请。 |
 | 富途香港、老虎、长桥香港 | [青岛证监局案例](https://www.csrc.gov.cn/qingdao/c105644/c7672300/content.shtml)列明所涉主体在境内未经核准经营证券业务。不能据此类平台的境外牌照认定其可在内地开户。 |
 | 盈透证券 IBKR | [服务地区列表](https://www.interactivebrokers.com/en/accounts/open-account-country-list.php)列有中国，单凭该列表无法判断所需居留证明或在内地可用的服务。 |
 | 嘉信理财、第一证券 Firstrade | 本次未核实仅持内地证件、常住内地的个人新户受理条件。 |

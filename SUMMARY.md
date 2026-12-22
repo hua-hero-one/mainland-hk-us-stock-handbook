@@ -20,6 +20,7 @@
 
 - **开户图解**：[致富证券](docs/brokers/chief.md) · [复星国际证券](docs/brokers/fosun.md) · [盈立证券](docs/brokers/usmart.md) · [腾达证券](docs/brokers/gigamoney.md) · [必贝证券](docs/brokers/bbae.md) · [BIT 证券](docs/brokers/bit.md)
 - **必贝证券入金**：[银行电汇](docs/brokers/bbae.md#wire) · [ACH](docs/brokers/bbae.md#ach) · [券商转户](docs/brokers/bbae.md#transfer)
+- **BIT 港股打新**：[无港卡入金与新股认购](docs/brokers/bit.md#ipo)
 - **BIT 美股入金**：[银行电汇](docs/brokers/bit.md#wire) · [电汇补贴](docs/brokers/bit.md#rebate) · [USDT / USDC 划转](docs/brokers/bit.md#deposit) · [到账问题](docs/brokers/bit.md#faq)
 - **腾达入金**：[港元 eDDA](docs/brokers/gigamoney.md#edda) · [众安 FPS](docs/brokers/gigamoney.md#fps) · [美元网银转账](docs/brokers/gigamoney.md#usd)
 - **致富入金验证**：[eDDA 即时存款](docs/brokers/chief.md#edda) · [网上银行转账](docs/brokers/chief.md#transfer)

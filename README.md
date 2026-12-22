@@ -53,7 +53,7 @@
 | **盈立证券**<br>美股碎股 · 定期投资 | [开户攻略](docs/brokers/usmart.md) · [开户奖励](docs/brokers/usmart.md#promo)<br>[赴港身份核实](docs/brokers/usmart.md#verify) |
 | **腾达证券**<br>美股夜盘 · 港股暗盘 | [开户攻略](docs/brokers/gigamoney.md) · [免佣活动](docs/brokers/gigamoney.md#promo)<br>[港元与美元入金](docs/brokers/gigamoney.md#deposit) |
 | **必贝（BBAE）证券**<br>美国券商 · 美股转户 | [开户攻略](docs/brokers/bbae.md) · [开户奖励](docs/brokers/bbae.md#promo)<br>[入金与转户](docs/brokers/bbae.md#deposit) |
-| **BIT 证券**<br>美股交易 · 稳定币划转 | [开户攻略](docs/brokers/bit.md) · [开户奖励](docs/brokers/bit.md#promo)<br>[电汇入金](docs/brokers/bit.md#wire) · [稳定币入金](docs/brokers/bit.md#deposit) |
+| **BIT 证券**<br>港美股交易 · [港股打新](docs/brokers/bit.md#ipo)<br>稳定币入金无需港卡 | [开户攻略](docs/brokers/bit.md) · [开户奖励](docs/brokers/bit.md#promo)<br>[电汇入金](docs/brokers/bit.md#wire) · [稳定币入金](docs/brokers/bit.md#deposit) |
 
 [开户材料](docs/brokers/README.md#documents) · [牌照查询](docs/brokers/institutions.md) · [佣金对比](docs/trading/fees.md#compare)
 
