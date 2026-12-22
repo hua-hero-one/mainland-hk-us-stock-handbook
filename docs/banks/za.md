@@ -6,7 +6,7 @@
 
 ## 开户邀请与迎新奖励
 
-**[前往众安银行开户邀请页 ↗](https://mobile.za.group/act/MGMShare/MGM_AssetAchievement/?language=zh&inviteCode=R36W28&name=%E6%9A%B4%E5%AF%8C**)**
+**[众安专属渠道开户链接 ↗](https://mobile.za.group/act/MGMShare/MGM_AssetAchievement/?language=zh&inviteCode=R36W28&name=%E6%9A%B4%E5%AF%8C**)**
 
 > 想参加迎新活动？开户时记得填写邀请码 **`R36W28`**。如果系统已自动填入，提交前核对一下即可。
 
