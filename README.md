@@ -62,7 +62,7 @@
 | **必贝（BBAE）证券** | 美国券商 · 美股转户 | 未要求 | [开户攻略](docs/brokers/bbae.md) · [开户奖励](docs/brokers/bbae.md#promo)<br>[入金与转户](docs/brokers/bbae.md#deposit) |
 | **BIT 证券** | 港股打新 · 稳定币入金无需港卡 | 未要求 | [开户攻略](docs/brokers/bit.md) · [开户奖励](docs/brokers/bit.md#promo)<br>[电汇入金](docs/brokers/bit.md#wire) · [稳定币入金](docs/brokers/bit.md#deposit) |
 
-> **提示：** 如果页面要求上传「海外证明文件」，请先查看可接受的文件类型。仅在券商明确接受时上传身份证或港澳通行证；如需境外居住或工作证明，请按要求另行提供。
+> **提示：** 如果页面要求上传「海外证明文件」，上传身份证或港澳通行证就行。
 
 **[佣金对比](docs/trading/fees.md#compare)** · [港股](docs/trading/fees.md#hk-order) · [美股](docs/trading/fees.md#us-order) · [美股期权](docs/trading/fees.md#options) · [融资利率](docs/trading/fees.md#margin)
 
@@ -86,7 +86,7 @@
 
 <p align="center">
   <strong>💬 交流与咨询</strong><br>
-  办卡有疑问？欢迎加微信「跨境通」。<br>
+  办卡有疑问？开通港美股券商有疑问？欢迎加微信「跨境通」。<br>
   <img src="assets/wechat-qr.jpg" width="160" alt="跨境通微信二维码">
 </p>
 
