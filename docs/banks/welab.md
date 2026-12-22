@@ -1,4 +1,4 @@
-# 汇立银行 WeLab：开户与钱包绑卡
+# 汇立银行 WeLab Bank 开户攻略
 
 [首页](../../README.md) › [银行对比](README.md) › 汇立　·　[直接看绑卡](#wallet)
 

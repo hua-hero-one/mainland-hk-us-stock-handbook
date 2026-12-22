@@ -1,4 +1,4 @@
-# 汇丰香港 HSBC One 开户指南
+# 汇丰香港 HSBC One 开户攻略
 
 [首页](../../README.md) › [银行对比](README.md) › 汇丰香港
 
