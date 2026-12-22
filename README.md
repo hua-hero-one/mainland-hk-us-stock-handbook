@@ -29,12 +29,11 @@
 | 🇭🇰 恒生银行 Hang Seng | [图文教程](docs/banks/hang-seng.md) |
 | 🇭🇰 众安银行 ZA Bank | [图文教程](docs/banks/za.md) |
 | 🇭🇰 汇立银行 WeLab | [图文教程](docs/banks/welab.md) |
+| 🇭🇰 平安数字银行 | [图文教程](docs/banks/ping-an.md) |
 | 🇲🇴 澳门蚂蚁银行 | [办理指南](docs/banks/ant-macau.md) |
 | 🇺🇸 美国银行卡 | [入门指南](docs/banks/us-cards.md) |
 
 [住址证明](docs/banks/documents.md#address) · [出入境记录](docs/banks/documents.md#entry) · [开户后自检](docs/banks/README.md#ready)
-
-延伸阅读：[银行开户攻略（知乎）↗](https://zhuanlan.zhihu.com/p/2117374669577786173)
 
 ## 💸 02 ｜ 跨境资金与支付
 

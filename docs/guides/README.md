@@ -7,7 +7,7 @@
 | 地区 | 银行与用卡 |
 | --- | --- |
 | 香港 | [汇丰 One](../banks/hsbc.md) · [中银香港](../banks/bochk.md) · [恒生](../banks/hang-seng.md) |
-| 香港数字银行 | [众安](../banks/za.md) · [汇立](../banks/welab.md) |
+| 香港数字银行 | [众安](../banks/za.md) · [汇立](../banks/welab.md) · [平安数字银行](../banks/ping-an.md) |
 | 澳门 | [蚂蚁银行](../banks/ant-macau.md) |
 | 日常支付 | [汇丰万事达借记卡](../banks/blue-lion.md) · [汇立绑卡](../banks/welab.md#wallet) |
 

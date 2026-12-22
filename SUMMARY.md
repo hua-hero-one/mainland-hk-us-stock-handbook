@@ -7,7 +7,7 @@
 ## 01　🏦 境外银行卡办理
 
 - **出发前**：[香港银行对比](docs/banks/README.md) · [办理材料](docs/banks/documents.md) · [住址证明](docs/banks/documents.md#address) · [出入境记录](docs/banks/documents.md#entry)
-- **香港银行**：[汇丰 One](docs/banks/hsbc.md) · [中银香港](docs/banks/bochk.md) · [恒生](docs/banks/hang-seng.md) · [众安](docs/banks/za.md) · [汇立](docs/banks/welab.md)
+- **香港银行**：[汇丰 One](docs/banks/hsbc.md) · [中银香港](docs/banks/bochk.md) · [恒生](docs/banks/hang-seng.md) · [众安](docs/banks/za.md) · [汇立](docs/banks/welab.md) · [平安数字银行](docs/banks/ping-an.md)
 - **澳门与美国**：[澳门蚂蚁银行](docs/banks/ant-macau.md) · [美国银行账户、借记卡与信用卡](docs/banks/us-cards.md)
 - **办卡后**：[账户自检](docs/banks/README.md#ready) · [汇丰 One 管理费](docs/banks/hsbc.md#fee) · [蓝狮子借记卡](docs/banks/blue-lion.md) · [汇立绑微信和支付宝](docs/banks/welab.md#wallet)
 
