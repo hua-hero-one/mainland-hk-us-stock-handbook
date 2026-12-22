@@ -2,7 +2,11 @@
 
 [首页](../../README.md) › [港美股券商开户](README.md) › 致富证券
 
-致富的非香港居民开户流程分两步：签署申请，再用本人香港银行账户入金核实身份。**签署后看到「提交成功」，还要点「存款／转账」。**
+## 券商简介
+
+[致富证券](https://www.chiefgroup.com.hk/hk/)（Chief Securities Limited）是香港致富集团旗下的证券公司，香港证监会中央编号为 `BWN872`。除港股和美股交易外，致富还提供港股新股认购、月供股票和股息再投资等服务。
+
+想定期买入港股，可以先了解月供计划；想同时交易美股，选账户时要单独核对美股权限。本文介绍非香港居民开户流程，**签署申请后，还要用本人同名香港银行账户入金核实身份。**
 
 [开户条件](#eligibility) · [准备材料](#prepare) · [开户图解](#steps) · [入金核身](#deposit) · [开户奖励](#promo) · [审核结果](#ready) · [常见问题](#faq)
 
@@ -19,7 +23,7 @@
 | 交易费用 | [港股佣金及平台费算例](../trading/fees.md#compare) |
 | 交易软件 | [致富官方软件下载](https://www.chiefgroup.com.hk/hk/account/download-software) |
 
-签约主体：致富证券有限公司（Chief Securities Limited），香港证监会中央编号 `BWN872`。[核对牌照](institutions.md)
+[核对致富证券有限公司的牌照](institutions.md)
 
 <a id="prepare"></a>
 

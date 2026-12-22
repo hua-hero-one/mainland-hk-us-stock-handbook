@@ -2,7 +2,11 @@
 
 [首页](../../README.md) › [港美股券商开户](README.md) › 复星国际证券
 
-复星国际证券（Fosun International Securities）的星财富 App 提供港美股账户申请入口。本文演示 **CA 见证开户**。走这条路径，只有内地身份证和银行卡还不够。
+## 券商简介
+
+复星国际证券（Fosun International Securities）通过「星财富」App 提供港股和美股交易服务。[复星财富控股的环球交易业务](https://www.fosunwealth.com/zhCn/global)涵盖股票、ETF 和港股新股认购，也提供港股暗盘交易，即在新股正式上市前的指定时段买卖。
+
+除了交易，投资者还可以查看研究报告、管理账户闲置资金。本文介绍星财富的 **CA 见证开户**流程，申请人需提前准备境外身份证件及境外工作或生活证明。
 
 [开户条件](#eligibility) · [准备材料](#prepare) · [开户图解](#steps) · [免佣活动](#promo) · [审核结果](#ready) · [常见问题](#faq)
 
@@ -20,7 +24,7 @@
 
 **下文 12 步适用于 CA 见证。** 选择这条路径后，按提示完成人脸验证并申请电子证书，无需把另一条路径的转账步骤加进来。
 
-[复星环球交易服务](https://www.fosunwealth.com/zhCn/global) · [核对签约公司与牌照](institutions.md)
+[核对签约公司与牌照](institutions.md)
 
 <a id="prepare"></a>
 
