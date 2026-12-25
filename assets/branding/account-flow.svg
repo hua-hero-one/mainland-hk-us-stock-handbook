@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 406" width="720" height="406" role="img" aria-labelledby="title desc">
+  <title id="title">港美股投资：银行和证券账户之间的资金往返</title>
+  <desc id="desc">先核对资格与资金用途。从银行转到券商叫入金，从券商提回银行叫出金。卖出后须等交收并查看可提款余额。</desc>
+  <rect width="720" height="406" rx="24" fill="#102b48"/>
+  <g font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="middle" font-size="23" fill="#fff">
+    <path d="M39 35l8 8 16-18" stroke="#5de1c2" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <text x="373" y="44" font-weight="bold">开户前，先确认申请资格和资金用途</text>
+    <rect x="24" y="70" width="236" height="192" rx="16" fill="#eff6ff"/>
+    <rect x="460" y="70" width="236" height="192" rx="16" fill="#e4fbf6"/>
+    <g fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path stroke="#2862b3" d="M109 119l33-20 33 20zM119 130v21m15-21v21m16-21v21m15-21v21m-56 9h66"/>
+      <path stroke="#087966" d="M546 101v59h65m-55-17 17-19 12 9 23-28m-15 0h15v15"/>
+      <path stroke="#5de1c2" d="M283 139h151l-12-11m12 11-12 11"/>
+      <path stroke="#ffcd77" d="M437 220H286l12-11m-12 11 12 11"/>
+    </g>
+    <g font-size="28" font-weight="bold" fill="#102b48">
+      <text x="142" y="201">银行账户</text>
+      <text x="578" y="201">证券账户</text>
+      <text x="360" y="120" fill="#5de1c2">入金</text>
+      <text x="360" y="201" fill="#ffcd77">出金</text>
+    </g>
+    <g fill="#36516d" font-size="22">
+      <text x="142" y="238">本人同名收付款</text>
+      <text x="578" y="238">买卖和持有股票</text>
+    </g>
+    <text x="360" y="310" fill="#ffcd77" font-weight="bold">卖出股票后，钱怎样回到银行？</text>
+    <path stroke="#92acc9" fill="none" stroke-width="3" d="M159 359h36l-9-8m9 8-9 8m149-8h36l-9-8m9 8-9 8m195-8h36l-9-8m9 8-9 8"/>
+    <text x="91" y="367">卖出成交</text>
+    <text x="265" y="367">等待交收</text>
+    <text x="464" y="367">查可提款余额</text>
+    <text x="646" y="367">出金</text>
+  </g>
+</svg>

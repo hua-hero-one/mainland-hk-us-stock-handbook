@@ -2,6 +2,8 @@
 
 [返回首页](README.md) · [找图文教程](docs/guides/README.md) · [我遇到了问题](docs/help/README.md)
 
+**新手必读**：[港美股投资全流程](docs/start/first-trade.md) · [一笔交易的资金变化](docs/start/first-trade.md#example) · [常用名词](docs/start/first-trade.md#terms)
+
 **只想在境内投资？** [先选渠道](docs/start/README.md) · [港股通门槛与标的](docs/start/stock-connect.md) · [QDII 基金申赎与溢价](docs/start/qdii.md)
 
 ## 01　🏦 境外银行卡办理
