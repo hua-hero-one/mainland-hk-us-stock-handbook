@@ -1,33 +1,88 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 406" width="720" height="406" role="img" aria-labelledby="title desc">
-  <title id="title">港美股投资：银行和证券账户之间的资金往返</title>
-  <desc id="desc">先核对资格与资金用途。从银行转到券商叫入金，从券商提回银行叫出金。卖出后须等交收并查看可提款余额。</desc>
-  <rect width="720" height="406" rx="24" fill="#102b48"/>
-  <g font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="middle" font-size="23" fill="#fff">
-    <path d="M39 35l8 8 16-18" stroke="#5de1c2" stroke-width="5" fill="none" stroke-linecap="round"/>
-    <text x="373" y="44" font-weight="bold">开户前，先确认申请资格和资金用途</text>
-    <rect x="24" y="70" width="236" height="192" rx="16" fill="#eff6ff"/>
-    <rect x="460" y="70" width="236" height="192" rx="16" fill="#e4fbf6"/>
-    <g fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-      <path stroke="#2862b3" d="M109 119l33-20 33 20zM119 130v21m15-21v21m16-21v21m15-21v21m-56 9h66"/>
-      <path stroke="#087966" d="M546 101v59h65m-55-17 17-19 12 9 23-28m-15 0h15v15"/>
-      <path stroke="#5de1c2" d="M283 139h151l-12-11m12 11-12 11"/>
-      <path stroke="#ffcd77" d="M437 220H286l12-11m-12 11 12 11"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="806" viewBox="0 0 640 806" role="img" aria-labelledby="title desc">
+  <title id="title">三个账户与港美股投资</title>
+  <desc id="desc">内地与境外银行之间跨境汇款和收款，境外银行与券商之间入金和出金，证券账户用于买入交易与卖出交收。</desc>
+  <defs>
+    <linearGradient id="blue" x2=".8" y2="1">
+      <stop stop-color="#55c8ff"/><stop offset=".55" stop-color="#2674eb"/><stop offset="1" stop-color="#153da6"/>
+    </linearGradient>
+    <linearGradient id="mint" x2=".8" y2="1">
+      <stop stop-color="#6cf5d4"/><stop offset=".55" stop-color="#0ab8aa"/><stop offset="1" stop-color="#006c87"/>
+    </linearGradient>
+    <linearGradient id="gold" x2=".8" y2="1">
+      <stop stop-color="#fff6ae"/><stop offset=".6" stop-color="#ffc348"/><stop offset="1" stop-color="#f18b16"/>
+    </linearGradient>
+    <linearGradient id="panel">
+      <stop stop-color="#eef7ff"/><stop offset="1" stop-color="#f1fcfa"/>
+    </linearGradient>
+    <g id="card">
+      <rect x="13" y="5" width="614" height="136" rx="25" fill="#deebf4"/>
+      <rect x="13" width="614" height="136" rx="25" fill="url(#panel)" stroke="#d2e6f1" stroke-width="2"/>
+      <ellipse cx="94" cy="113" rx="51" ry="7" fill="#bfd9ec" opacity=".65"/>
     </g>
-    <g font-size="28" font-weight="bold" fill="#102b48">
-      <text x="142" y="201">银行账户</text>
-      <text x="578" y="201">证券账户</text>
-      <text x="360" y="120" fill="#5de1c2">入金</text>
-      <text x="360" y="201" fill="#ffcd77">出金</text>
+    <g id="coin">
+      <circle cy="3" r="23" fill="#d97712"/><circle r="23" fill="url(#gold)"/>
+      <circle r="18" fill="none" stroke="#fff2b6" stroke-width="2"/>
+      <text y="9" font-size="26" text-anchor="middle" font-weight="bold" fill="#9e5005">$</text>
     </g>
-    <g fill="#36516d" font-size="22">
-      <text x="142" y="238">本人同名收付款</text>
-      <text x="578" y="238">买卖和持有股票</text>
+    <g id="arrows">
+      <path d="M274 0V44m-13-13 13 13 13-13" stroke="#00977f" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M366 44V0m-13 13 13-13 13 13" stroke="#ed8732" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-    <text x="360" y="310" fill="#ffcd77" font-weight="bold">卖出股票后，钱怎样回到银行？</text>
-    <path stroke="#92acc9" fill="none" stroke-width="3" d="M159 359h36l-9-8m9 8-9 8m149-8h36l-9-8m9 8-9 8m195-8h36l-9-8m9 8-9 8"/>
-    <text x="91" y="367">卖出成交</text>
-    <text x="265" y="367">等待交收</text>
-    <text x="464" y="367">查可提款余额</text>
-    <text x="646" y="367">出金</text>
+  </defs>
+  <rect width="640" height="806" rx="24" fill="white"/>
+  <g font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" fill="#103452" font-size="32" font-weight="bold">
+    <g transform="translate(0 12)">
+      <use href="#card"/>
+      <g transform="translate(39 25) rotate(-9 52 43)">
+        <rect x="10" y="2" width="99" height="68" rx="11" fill="url(#mint)"/>
+        <rect y="19" width="103" height="69" rx="11" fill="#153d95"/>
+        <rect y="15" width="103" height="69" rx="11" fill="url(#blue)"/>
+        <rect x="13" y="32" width="24" height="18" rx="4" fill="url(#gold)"/>
+        <path d="M14 67h31m8 0h12" stroke="#d3edff" stroke-width="5" stroke-linecap="round"/>
+        <text x="66" y="55" fill="white" font-size="31">¥</text>
+      </g>
+      <text x="178" y="58">内地银行账户</text>
+      <text x="178" y="100" font-size="24" font-weight="400" fill="#405e77">工商银行、招商银行、中国银行等</text>
+    </g>
+    <g transform="translate(0 225)">
+      <use href="#card"/>
+      <path fill="#205695" d="M41 52v-7l52-22 52 22v7zM42 103h102v10H42z"/>
+      <path fill="url(#blue)" d="M39 46l54-27 54 27zM45 97h96v10H45z"/>
+      <path stroke="#2361ae" stroke-width="13" d="M57 52v44m24-44v44m24-44v44m24-44v44"/>
+      <path stroke="#80ccff" stroke-width="8" d="M54 52v44m24-44v44m24-44v44m24-44v44"/>
+      <circle cx="93" cy="35" r="5" fill="white"/>
+      <use href="#coin" x="132" y="91"/>
+      <text x="178" y="58">境外银行账户</text>
+      <text x="178" y="100" font-size="24" font-weight="400" fill="#405e77">香港、澳门、美国、新加坡等</text>
+    </g>
+    <g transform="translate(0 438)">
+      <use href="#card"/>
+      <path d="M91 88v20M65 111h52" stroke="#32578b" stroke-width="10" stroke-linecap="round"/>
+      <rect x="37" y="25" width="112" height="70" rx="10" fill="#15375a"/>
+      <rect x="37" y="20" width="112" height="70" rx="10" fill="url(#blue)"/>
+      <rect x="43" y="26" width="100" height="56" rx="6" fill="#11345d"/>
+      <path d="M53 68l21-18 17 11 21-22 20 7" fill="none" stroke="#54ecce" stroke-width="5" stroke-linejoin="round"/>
+      <use href="#coin" x="135" y="91"/>
+      <text x="178" y="58">境外证券账户</text>
+      <text x="178" y="100" font-size="24" font-weight="400" fill="#405e77">致富、复星、盈立、腾达、必贝、BIT</text>
+    </g>
+    <g transform="translate(0 651)">
+      <use href="#card"/>
+      <rect x="47" y="79" width="24" height="33" rx="5" fill="url(#blue)"/>
+      <rect x="81" y="66" width="24" height="46" rx="5" fill="url(#blue)"/>
+      <rect x="115" y="43" width="24" height="69" rx="5" fill="url(#mint)"/>
+      <path d="M44 63l30-24 20 9 36-28m-19 1 19-1-3 16" stroke="#088979" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+      <text x="178" y="58">港美股投资</text>
+      <text x="178" y="100" font-size="24" font-weight="400" fill="#405e77">港股、美股、ETF、期权、新股认购</text>
+    </g>
+    <g font-size="26">
+      <use href="#arrows" y="167"/><use href="#arrows" y="380"/><use href="#arrows" y="593"/>
+      <g fill="#007b69" text-anchor="end">
+        <text x="239" y="198">跨境汇款</text><text x="239" y="411">券商入金</text><text x="239" y="624">买入交易</text>
+      </g>
+      <g fill="#b35312">
+        <text x="401" y="198">跨境收款</text><text x="401" y="411">券商出金</text><text x="401" y="624">卖出交收</text>
+      </g>
+    </g>
   </g>
 </svg>
