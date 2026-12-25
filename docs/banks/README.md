@@ -130,4 +130,4 @@
 
 更新日期：2026 年 12 月 22 日　·　[赴港开户材料清单](documents.md)
 
-[图文攻略](../guides/README.md) · [跨境资金与支付](../funding/README.md) · [返回首页](../../README.md)
+[图文攻略](../guides/README.md) · [跨境资金进出](../funding/README.md) · [返回首页](../../README.md)

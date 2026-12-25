@@ -114,4 +114,4 @@
 
 更新日期：2026 年 12 月 22 日　·　[中银香港](https://www.bochk.com/)
 
-[银行对比](README.md) · [跨境资金与支付](../funding/README.md) · [返回首页](../../README.md)
+[银行对比](README.md) · [跨境资金进出](../funding/README.md) · [返回首页](../../README.md)

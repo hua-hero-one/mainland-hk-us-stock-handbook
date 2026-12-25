@@ -11,10 +11,11 @@
 - **澳门银行**：[澳门蚂蚁银行](docs/banks/ant-macau.md)
 - **办卡后**：[账户自检](docs/banks/README.md#ready) · [汇丰 One 管理费](docs/banks/hsbc.md#fee) · [蓝狮子借记卡](docs/banks/blue-lion.md) · [汇立绑微信和支付宝](docs/banks/welab.md#wallet)
 
-## 02　💸 跨境资金与支付
+## 02　💸 跨境资金进出
 
 - **资金用途**：[入金与出金条件](docs/funding/README.md#securities) · [个人购汇额度](docs/funding/README.md#quota)
-- **转账方式与费用**：[FPS、eDDA 与汇兑成本](docs/funding/README.md#local) · [跨境支付通](docs/funding/payment-connect.md) · [SWIFT 电汇](docs/funding/swift.md)
+- **跨境汇款**：[内地与香港](docs/funding/payment-connect.md#hk) · [内地与澳门](docs/funding/payment-connect.md#macau) · [SWIFT 电汇](docs/funding/swift.md)
+- **转账与提款**：[FPS 与 eDDA](docs/funding/README.md#local) · [汇兑成本](docs/funding/README.md#cost) · [卖出后提款](docs/management/README.md#withdrawal) · [汇款未到账](docs/help/README.md#transfer)
 
 ## 03　📈 港美股券商开户
 

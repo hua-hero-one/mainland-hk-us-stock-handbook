@@ -39,13 +39,25 @@
 
 [住址证明](docs/banks/documents.md#address) · [出入境记录](docs/banks/documents.md#entry) · [开户后自检](docs/banks/README.md#ready)
 
-## 💸 02 ｜ 跨境资金与支付
+## 💸 02 ｜ 跨境资金进出
 
-> [有了港卡，就能给券商入金吗？](docs/funding/README.md#securities)
+> **先看用途，再选转账工具。** 内地个人购汇款不能用于境外证券投资，先转入本人境外账户也一样。比较汇款成本时，除了手续费，还要看汇率和实际到账金额。
 
-- **资金用途**　[购汇额度](docs/funding/README.md#quota) · [出入金条件](docs/funding/README.md#securities)
-- **跨境汇款**　[跨境支付通](docs/funding/payment-connect.md) · [SWIFT 电汇](docs/funding/swift.md)
-- **转账查询**　[方式与费用](docs/funding/README.md#local) · [汇款未到账](docs/help/README.md#transfer)
+| 你现在想做什么 | 先查什么 | 入口 |
+| --- | --- | --- |
+| 购汇并汇到境外账户 | 汇往香港、澳门、美国或新加坡等地，先确认用途、收款币种及所需凭证。每年等值 5 万美元是购汇便利化额度。 | [购汇额度](docs/funding/README.md#quota) |
+| 给券商入金 | 核对资金来源、同名账户要求和券商接受的汇款地区及币种。 | [入金条件](docs/funding/README.md#securities) |
+| 卖出股票后提款 | 先查交收日和可提款余额。如需汇回内地，收汇和结汇要分别确认。 | [提款流程](docs/management/README.md#withdrawal) |
+| 汇款已扣款但没到账 | 先查订单状态，再凭汇款编号联系汇出行，避免重复汇款。 | [查询步骤](docs/help/README.md#transfer) |
+
+| 转账工具 | 一句话说明 |
+| --- | --- |
+| [FPS 转数快](docs/funding/README.md#local) | 香港本地转账，通常实时到账。 |
+| [eDDA](docs/funding/README.md#local) | 授权券商从银行账户扣款，部分券商也用它做入金核身。 |
+| [跨境支付通](docs/funding/payment-connect.md) | 内地与香港、内地与澳门之间的合资格即时汇款，**不能用于证券入金**。 |
+| [SWIFT 电汇](docs/funding/swift.md) | 银行跨境汇款，美股券商常用，注意中间行和收款行费用。 |
+
+[汇款前问清四件事](docs/funding/README.md#checklist) · [算一次真实成本](docs/funding/README.md#cost) · [收款指示怎么核对](docs/funding/swift.md)
 
 <a id="brokers"></a>
 
